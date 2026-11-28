@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-11-28T08:53:44+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-11-28T16:15:00+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/about/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/vulnerabilities/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/advisories/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/threats/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/incidents/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/policy/</loc></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/28/uk-app-fraud-losses-surge-22-to-316m-in-h1-2026/</loc><lastmod>2026-11-28T16:15:00+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/28/erlang-otp-flaw-allows-tls-1-2-server-impersonation/</loc><lastmod>2026-11-28T16:14:59+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/28/boston-scientific-confirms-vishing-breach-of-cloud-it-apps/</loc><lastmod>2026-11-28T16:14:44+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/28/hk-construction-app-breach-may-expose-500-000-workers-data/</loc><lastmod>2026-11-28T16:14:25+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/28/korea-post-mobile-service-breach-exposes-113-000-customer-records/</loc><lastmod>2026-11-28T16:14:03+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/28/hong-kong-pcpd-investigates-smartplay-data-breach-potentially/</loc><lastmod>2026-11-28T16:12:34+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/28/booba-ransomware-spreads-from-water-plant-to-local-government-network/</loc><lastmod>2026-11-28T16:12:18+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/28/hisense-tv-tracks-viewing-via-acr-despite-ad-opt-out/</loc><lastmod>2026-11-28T08:53:44+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/28/ukrainian-electrolux-boilers-found-connecting-to-russian-servers/</loc><lastmod>2026-11-28T08:53:23+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/28/us-doj-reports-800-defendants-in-anti-scam-crackdown/</loc><lastmod>2026-11-28T08:53:01+00:00</lastmod></url>
