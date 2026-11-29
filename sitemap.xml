@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-11-29T08:52:41+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-11-29T16:00:11+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/about/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/vulnerabilities/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/advisories/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/threats/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/incidents/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/policy/</loc></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/uk-delays-national-cyber-action-plan-to-9-december/</loc><lastmod>2026-11-29T16:00:11+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-data-theft/</loc><lastmod>2026-11-29T15:59:20+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/fake-ocam-downloads-linked-to-gh0strat-malware/</loc><lastmod>2026-11-29T15:59:03+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/group-ib-uncovers-3-089-telegram-job-posts-in-suspected-spy/</loc><lastmod>2026-11-29T15:58:41+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/telegram-warns-iphone-users-of-mass-browser-based-hacking/</loc><lastmod>2026-11-29T15:56:59+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/air-force-cloud-one-platform-breached-critical-systems-unaffected/</loc><lastmod>2026-11-29T15:56:44+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/new-balance-japan-breach-exposes-3-7m-records-via-plaid-karte/</loc><lastmod>2026-11-29T15:56:27+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/college-board-confirms-breach-of-account-and-financial-aid-systems/</loc><lastmod>2026-11-29T15:56:12+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/fortinet-4-400-malicious-domains-waiting-for-holiday-shoppers/</loc><lastmod>2026-11-29T08:52:41+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/push-security-identifies-phishing-kits-with-highest-breakthrough-rates/</loc><lastmod>2026-11-29T08:52:17+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/juniper-session-smart-conductor-flaw-exploited-in-attacks/</loc><lastmod>2026-11-29T08:52:16+00:00</lastmod></url>
