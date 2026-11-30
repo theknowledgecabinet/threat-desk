@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ubuntu leaves NoisyTCP and KVM flaws unpatched · Threat Desk</title>
+<meta name="description" content="Ubuntu has not yet released fixes for two high-severity Linux kernel vulnerabilities, one of which allows remote crashes without authentication.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Ubuntu leaves NoisyTCP and KVM flaws unpatched">
+<meta property="og:description" content="Ubuntu has not yet released fixes for two high-severity Linux kernel vulnerabilities, one of which allows remote crashes without authentication.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/11/30/ubuntu-leaves-noisytcp-and-kvm-flaws-unpatched/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/436/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-11-30T08:46:44+00:00">2026-11-30 08:46 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">NO PATCH YET</span></div>
+<h1>Ubuntu leaves NoisyTCP and KVM flaws unpatched</h1>
+<p class="standfirst">Ubuntu has not yet released fixes for two high-severity Linux kernel vulnerabilities, one of which allows remote crashes without authentication.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-99288" rel="noopener">CVE-2026-99288</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-99312" rel="noopener">CVE-2026-99312</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/436/large.webp" srcset="/threat-desk/assets/media/436/card.webp 480w, /threat-desk/assets/media/436/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-98432, CVE-2026-99288, CVE-2026-99312" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Independent security researcher Hanno Böck warned on 25 November that Ubuntu has not released fixes for NoisyTCP (CVE-2026-99288) and a KVM nested virtualization flaw (CVE-2026-99312). NoisyTCP, disclosed by Hyunwoo Kim, exists in the kernel’s TCP connection matching logic and can trigger a kernel panic remotely without authentication. Because the bug resides in the kernel rather than the application, a crash triggered through a web service in a container can bring down the entire host. Kim reported the bug had been present in Linux for approximately 11 years, with an upstream fix already available.</p><p>The KVM vulnerability, rated 8.8 by Ubuntu, affects AMD nested virtualization by carrying over memory-management information from the wrong guest level, potentially weakening virtual machine isolation. Ubuntu’s security tracker lists the standard linux packages for Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS, and 26.10 as vulnerable to both issues, with work in progress for NoisyTCP across all four releases and for the KVM flaw on 26.10. However, cloud- and hardware-specific kernels have separate entries, meaning the Ubuntu release number alone does not determine if a specific system is affected.</p><p>Administrators are advised to identify their running kernel using uname -r and match it against Ubuntu’s trackers. For NoisyTCP, priority should be given to internet-facing servers and hosts sharing a kernel across containers. For the KVM flaw, operators should identify AMD hosts allowing nested virtualization, particularly those running guests controlled by untrusted users, and review whether those guests require nested virtualization while awaiting the fix.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Ubuntu 22.04 LTS, 24.04 LTS, 26.04 LTS, 26.10 (standard linux packages); Ubuntu 20.04 LTS (optional 5.15 hardware enablement kernel for KVM flaw)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Use uname -r to identify the running kernel and match it to Ubuntu’s security tracker entries.</li><li>Prioritise internet-facing servers and hosts sharing a kernel across containers for NoisyTCP mitigation.</li><li>Identify AMD hosts with nested virtualization enabled and review if guests require it while the fix is pending.</li><li>Monitor Ubuntu’s security tracker for the fixed package and schedule a reboot once available.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/ubuntu-noisytcp-and-kvm-vulnerabilities-unpatched/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-98432" rel="noopener">Official record for CVE-2026-98432 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-99288" rel="noopener">Official record for CVE-2026-99288 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-99312" rel="noopener">Official record for CVE-2026-99312 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

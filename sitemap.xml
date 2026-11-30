@@ -1,12 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-11-29T16:00:11+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-11-30T08:47:56+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/about/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/vulnerabilities/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/advisories/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/threats/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/incidents/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/policy/</loc></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/30/kenya-ecitizen-breach-32m-identity-records-reportedly-leaked/</loc><lastmod>2026-11-30T08:47:56+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/30/apple-to-block-emudhra-certificates-over-weak-key-flaw/</loc><lastmod>2026-11-30T08:47:43+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/30/college-board-registration-disrupted-by-cyberattack/</loc><lastmod>2026-11-30T08:47:25+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/30/hi-view-resources-loses-c-1-56m-in-fraudulent-wire-transfer/</loc><lastmod>2026-11-30T08:47:02+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/30/cert-in-warns-of-sql-injection-flaw-in-digit-core-v2-9/</loc><lastmod>2026-11-30T08:46:48+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/30/ubuntu-leaves-noisytcp-and-kvm-flaws-unpatched/</loc><lastmod>2026-11-30T08:46:44+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/30/hex-pm-patched-cvss-10-rce-after-attackers-breached-six-servers/</loc><lastmod>2026-11-30T08:46:43+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/30/jagex-shuts-down-runescape-logins-after-unauthorised-system-access/</loc><lastmod>2026-11-30T08:46:12+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/30/decathlon-confirms-breach-of-customer-records-via-third-party-provider/</loc><lastmod>2026-11-30T08:45:12+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/uk-delays-national-cyber-action-plan-to-9-december/</loc><lastmod>2026-11-29T16:00:11+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-data-theft/</loc><lastmod>2026-11-29T15:59:20+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/11/29/fake-ocam-downloads-linked-to-gh0strat-malware/</loc><lastmod>2026-11-29T15:59:03+00:00</lastmod></url>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hex.pm patched CVSS 10 RCE after attackers breached six servers · Threat Desk</title>
+<meta name="description" content="An unauthenticated remote code execution flaw in the Elixir package registry allowed attackers to run commands on six servers, exposing potential data theft.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Hex.pm patched CVSS 10 RCE after attackers breached six servers">
+<meta property="og:description" content="An unauthenticated remote code execution flaw in the Elixir package registry allowed attackers to run commands on six servers, exposing potential data theft.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/11/30/hex-pm-patched-cvss-10-rce-after-attackers-breached-six-servers/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/435/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-11-30T08:46:43+00:00">2026-11-30 08:46 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-bad">EXPLOITED</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Hex.pm patched CVSS 10 RCE after attackers breached six servers</h1>
+<p class="standfirst">An unauthenticated remote code execution flaw in the Elixir package registry allowed attackers to run commands on six servers, exposing potential data theft.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-129514" rel="noopener">CVE-2026-129514</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-124283" rel="noopener">CVE-2026-124283</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/435/large.webp" srcset="/threat-desk/assets/media/435/card.webp 480w, /threat-desk/assets/media/435/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-124283, CVE-2026-129514" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Attackers exploited CVE-2026-129514 on 23 November 2026 to execute operating system commands on six Hex.pm web servers. The vulnerability, which dates back to February 2016, allowed unauthenticated remote attackers to run commands via a crafted Erlang external term format request body. Hex.pm stated it blocked the traffic and deployed a fix within 20 minutes of the incident.</p><p>The registry confirmed that the flaw carried a CVSS 4.0 base score of 10.0. While Hex.pm found no evidence of unauthorized package modifications or lasting access, it cannot rule out data theft because it does not log database reads. Exposed data may include email addresses, password and API key hashes, two-factor authentication secrets, session data, and audit logs.</p><p>During the investigation, researchers identified a similar deserialization vulnerability in Ash’s keyset pagination, tracked as CVE-2026-124283. This flaw, with a CVSS score of 8.9, allowed unauthenticated attackers to execute arbitrary code or inject SQL through forged cursors. The issue was fixed in Ash 3.38.0, released on 24 November 2026.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">hex.pm: from 2016-02-23 before 2026-11-23; hexpm/hexpm: from ab1bbcef7cc8395d1056d3b1aa6a174353492d59 before 379b0a29bcc95164249f38ad7d772a37a8ff9533; ash: from 3.31.3 before 3.38.0</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Change Hex.pm passwords and set up a new authenticator entry at hex.pm/dashboard/security.</li><li>Save the new recovery codes provided by the dashboard.</li><li>Install updated clients when available to ensure the registry signing key is replaced.</li><li>Verify that links in Hex.pm emails point to hex.pm to avoid phishing.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://securityaffairs.com/204298/uncategorized/hex-pm-attack-exposes-a-flaw-dating-back-to-2016.html" rel="noopener">Security Affairs</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124283" rel="noopener">Official record for CVE-2026-124283 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-129514" rel="noopener">Official record for CVE-2026-129514 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
