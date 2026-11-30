@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Critical RubyGems flaw could allow RCE on registry servers · Threat Desk</title>
+<meta name="description" content="RubyGems.org patched a critical deserialization vulnerability that could allow authenticated attackers to execute code on registry infrastructure, though no live exploitation was confirmed.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Critical RubyGems flaw could allow RCE on registry servers">
+<meta property="og:description" content="RubyGems.org patched a critical deserialization vulnerability that could allow authenticated attackers to execute code on registry infrastructure, though no live exploitation was confirmed.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/11/30/critical-rubygems-flaw-could-allow-rce-on-registry-servers/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/460/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-11-30T16:06:00+00:00">2026-11-30 16:06 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Critical RubyGems flaw could allow RCE on registry servers</h1>
+<p class="standfirst">RubyGems.org patched a critical deserialization vulnerability that could allow authenticated attackers to execute code on registry infrastructure, though no live exploitation was confirmed.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/460/large.webp" srcset="/threat-desk/assets/media/460/card.webp 480w, /threat-desk/assets/media/460/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="" decoding="async"><figcaption></figcaption></figure>
+<div class="body"><p>RubyGems.org disclosed a critical vulnerability in its package upload process, identified as GHSA-7h7w-m82c-x2xg. The flaw stems from a discrepancy between the metadata validator and the YAML parser, which interpreted specific gemspec fields differently. While the validator treated input as plain text, the parser converted it into a regular expression, leading to CWE-502 deserialization of untrusted data.</p><p>Maintainers demonstrated remote code execution in local testing by chaining this parsing flaw with a memory corruption bug in Ruby’s regular expression compiler. The attack required an attacker to hold a RubyGems.org account and an API key with publish permissions, but did not require ownership of the specific gem being uploaded. The registry processed metadata before checking whether the publisher owned the package name, meaning an ownership check could not protect the upload process from the earlier parsing flaw.</p><p>The advisory, published on 26 November 2026, carries a CVSS 4.0 score of 9.0. Maintainers reviewed 29,100 gems published between 5 October and 4 November 2026 and found no direct evidence of exploitation on the public registry. However, they noted that limited log retention and the absence of upload content logging prevented them from ruling out earlier attempts.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">RubyGems.org registry servers; Ruby 4.0.9 (in local testing context)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Self-hosted RubyGems.org deployments should update to a code revision containing the fix, as no patched gem release is available.</li><li>Developers using the hosted RubyGems.org service require no immediate action.</li><li>Monitor for upload worker crashes or memory exhaustion, which may occur even in Ruby builds not susceptible to code execution.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/critical-rubygems-vulnerability/" rel="noopener">Cyber Security News</a></li><li><a href="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html" rel="noopener">The Hacker News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

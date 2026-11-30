@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exposed Android toolkit Godfather Tech targets 182 banks · Threat Desk</title>
+<meta name="description" content="CloudSEK researchers uncovered a commercial Android malware toolkit with fake screens for 182 banks and 38 crypto platforms after a seller left development files publicly accessible.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Exposed Android toolkit Godfather Tech targets 182 banks">
+<meta property="og:description" content="CloudSEK researchers uncovered a commercial Android malware toolkit with fake screens for 182 banks and 38 crypto platforms after a seller left development files publicly accessible.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/11/30/exposed-android-toolkit-godfather-tech-targets-182-banks/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/458/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-11-30T16:05:21+00:00">2026-11-30 16:05 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span></div>
+<h1>Exposed Android toolkit Godfather Tech targets 182 banks</h1>
+<p class="standfirst">CloudSEK researchers uncovered a commercial Android malware toolkit with fake screens for 182 banks and 38 crypto platforms after a seller left development files publicly accessible.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/458/large.webp" srcset="/threat-desk/assets/media/458/card.webp 480w, /threat-desk/assets/media/458/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Bank lobby with fake login screens at teller counters" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>CloudSEK researchers identified the Godfather Tech Android fraud toolkit after its seller left a development folder publicly accessible on two hosts. The exposed workspace contained over 149,000 files, including 11,856 related to an Android remote access trojan (RAT), source code, and 102 download page templates. The files link the toolkit to a Chinese-speaking Telegram brand, distinct from the unrelated Android banking malware also known as Godfather.</p><p>The toolkit builds on the Flying Eagle malware, copied and sold under names such as Octopus Goes Overseas and Galaxy V6. It allows operators to watch screens, capture keystrokes and payment PINs, and intercept one-time codes via SMS. A related panel uses AI analysis of text messages to estimate a victim’s wealth, while the malware can scan photos for bank cards and identity documents. The fake-screen catalogues include entries for 182 banks across 56 countries and 38 crypto exchanges, though CloudSEK noted this does not imply those organisations were breached.</p><p>Security teams should search for the published app, code, and server indicators, including IPs 14.128.50[.]149 and 14.128.50[.]253, and domains ts5025[.]cc, s95[.]cn, and beta666888[.]cc. Banks should combine remote control and Accessibility warning signs with transaction checks, confirming large transfers through separate trusted channels. Crypto firms should remind users that support never asks for recovery words.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Android devices; 182 banks across 56 countries; 38 crypto exchanges, wallets and payment apps; 14 payment PIN providers</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Search for and block the identified IP addresses and domains associated with the toolkit.</li><li>Review installed apps for combinations of Accessibility, administrator, notification, and SMS permissions.</li><li>Confirm large financial transfers through a separate trusted channel to bypass potential interception.</li><li>Test face verification systems against replayed video to prevent bypass via recorded footage.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://securityaffairs.com/204320/malware/godfather-tech-one-android-toolkit-182-banks-on-the-menu.html" rel="noopener">Security Affairs</a></li><li><a href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html" rel="noopener">The Hacker News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

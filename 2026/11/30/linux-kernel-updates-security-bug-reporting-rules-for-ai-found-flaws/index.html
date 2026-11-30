@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linux kernel updates security bug reporting rules for AI-found flaws · Threat Desk</title>
+<meta name="description" content="Linus Torvalds merged a revised security reporting guide for Linux 7.4-rc5, clarifying that fixes for AI-discovered bugs must be handled publicly to avoid unnecessary embargoes.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Linux kernel updates security bug reporting rules for AI-found flaws">
+<meta property="og:description" content="Linus Torvalds merged a revised security reporting guide for Linux 7.4-rc5, clarifying that fixes for AI-discovered bugs must be handled publicly to avoid unnecessary embargoes.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/11/30/linux-kernel-updates-security-bug-reporting-rules-for-ai-found-flaws/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/478/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#0d9488" href="/threat-desk/section/policy/">Policy and law</a>
+<time datetime="2026-11-30T16:17:45+00:00">2026-11-30 16:17 UTC</time></div>
+<h1>Linux kernel updates security bug reporting rules for AI-found flaws</h1>
+<p class="standfirst">Linus Torvalds merged a revised security reporting guide for Linux 7.4-rc5, clarifying that fixes for AI-discovered bugs must be handled publicly to avoid unnecessary embargoes.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/478/large.webp" srcset="/threat-desk/assets/media/478/card.webp 480w, /threat-desk/assets/media/478/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Lighthouse shaped like a rulebook guiding data tiles across the sea." decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Willy Tarreau prepared the update to the Linux kernel’s security bug reporting guide, which was merged ahead of Linux 7.4-rc5. The revision consolidates previously inconsistent instructions regarding where to send reports, when to follow up, and how to handle specific types of vulnerabilities. The guide specifies that the kernel security list is reserved for urgent, easily exploitable bugs that pose an imminent threat to production systems, while most reports received are ordinary bugs from users unfamiliar with the kernel’s threat model.</p><p>A significant change concerns bugs identified with AI assistance. The guide states that fixes and descriptions for these issues must go through the public patch process, with exploit details kept out of the commit message. The security team noted that AI-discovered bugs &quot;systematically surface simultaneously across multiple researchers, often on the same day,&quot; making private embargoes ineffective. Reporters are instructed to send the report and reproducer privately to maintainers with a reference to the public patch.</p><p>The guide also tightens requirements for report quality. Every report must list affected kernel versions by exact version or commit ID, describe the problem and its impact, include a reproducer, and identify what triggers the bug. Reports mentioning only &quot;latest mainline&quot; or a distribution kernel will not be processed. For AI-assisted findings, reporters must verify facts, test the reproducer, and include a Fixes: tag. If a reproducer does not work or cannot be produced, the guide warns that the validity of the report should be seriously questioned.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Linux kernel (specifically ahead of Linux 7.4-rc5)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Review the updated Linux kernel security bug reporting guide before submitting vulnerability reports.</li><li>Ensure reports include exact kernel versions or commit IDs, a reproducer, a clear description of the impact, and identification of what triggers the bug.</li><li>For AI-assisted findings, submit the fix publicly via the patch process while sending the report and reproducer privately to maintainers.</li><li>Use git send-email --suppress-cc=all for private patches to prevent automatic copying to public mailing lists.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/" rel="noopener">Help Net Security</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
