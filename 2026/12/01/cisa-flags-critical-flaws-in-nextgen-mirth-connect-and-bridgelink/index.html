@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CISA flags critical flaws in Nextgen Mirth Connect and BridgeLink · Threat Desk</title>
+<meta name="description" content="CISA has issued an advisory for critical vulnerabilities in healthcare integration software that allow attackers to execute arbitrary scripts and perform man-in-the-middle attacks if default credentials are used.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="CISA flags critical flaws in Nextgen Mirth Connect and BridgeLink">
+<meta property="og:description" content="CISA has issued an advisory for critical vulnerabilities in healthcare integration software that allow attackers to execute arbitrary scripts and perform man-in-the-middle attacks if default credentials are used.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/01/cisa-flags-critical-flaws-in-nextgen-mirth-connect-and-bridgelink/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/526/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#2563eb" href="/threat-desk/section/advisories/">Advisories</a>
+<time datetime="2026-12-01T17:37:44+00:00">2026-12-01 17:37 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>CISA flags critical flaws in Nextgen Mirth Connect and BridgeLink</h1>
+<p class="standfirst">CISA has issued an advisory for critical vulnerabilities in healthcare integration software that allow attackers to execute arbitrary scripts and perform man-in-the-middle attacks if default credentials are used.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-128050" rel="noopener">CVE-2026-128050</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-128061" rel="noopener">CVE-2026-128061</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-128062" rel="noopener">CVE-2026-128062</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/526/large.webp" srcset="/threat-desk/assets/media/526/card.webp 480w, /threat-desk/assets/media/526/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-128050, CVE-2026-128061, CVE-2026-128062" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>The Cybersecurity and Infrastructure Security Agency (CISA) has published an advisory detailing three critical vulnerabilities affecting Nextgen Healthcare Mirth Connect, Innovar Healthcare BridgeLink, and Open Integration Engine. The flaws, rated with a CVSS v3.1 score of 9.8, stem from the use of default credentials and insufficiently protected credentials. If a new instance is installed with the default admin password unchanged and the API port exposed, an attacker can log in and create channels that execute arbitrary scripts on the local machine.</p><p>According to the advisory, successful exploitation could allow an attacker to obtain credentials and impersonate a server, resulting in a man-in-the-middle attack. The vulnerabilities affect Mirth Connect versions prior to 4.7.0, BridgeLink versions prior to 26.3.1, and Open Integration Engine versions 4.6.0 and earlier. The issues are classified under CWE-1392 (Use of Default Credentials) and related credential protection weaknesses.</p><p>Nextgen Healthcare has addressed the vulnerabilities in Mirth Connect version 4.7.0, where channel scripts are disabled by default and must be manually enabled by an administrator. Innovar Healthcare has fixed the issue in BridgeLink version 26.3.1 and later, while Open Integration Engine recommends updating to version 4.6.1. For users unable to update immediately, the advisory suggests editing the mirth.properties configuration file to update password requirements.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Nextgen Healthcare Mirth Connect &lt;4.7.0; Innovar Healthcare BridgeLink &lt;26.3.1; Open Integration Engine &lt;=4.6.0</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Update Nextgen Healthcare Mirth Connect to version 4.7.0 or later.</li><li>Update Innovar Healthcare BridgeLink to version 26.3.1 or later.</li><li>Update Open Integration Engine to version 4.6.1.</li><li>If updating is not possible, edit the mirth.properties configuration file to enforce stronger password requirements.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01" rel="noopener">CISA advisories</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI models find 18-year-old UEFI flaw bypassing Secure Boot · Threat Desk</title>
+<meta name="description" content="AI models at Google and Anthropic independently identified an 18-year-old UEFI vulnerability in EDK II that allows pre-OS code execution, months before its official disclosure.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="AI models find 18-year-old UEFI flaw bypassing Secure Boot">
+<meta property="og:description" content="AI models at Google and Anthropic independently identified an 18-year-old UEFI vulnerability in EDK II that allows pre-OS code execution, months before its official disclosure.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/01/ai-models-find-18-year-old-uefi-flaw-bypassing-secure-boot/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/533/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-01T17:39:01+00:00">2026-12-01 17:39 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-bad">NO PATCH YET</span></div>
+<h1>AI models find 18-year-old UEFI flaw bypassing Secure Boot</h1>
+<p class="standfirst">AI models at Google and Anthropic independently identified an 18-year-old UEFI vulnerability in EDK II that allows pre-OS code execution, months before its official disclosure.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-97631" rel="noopener">CVE-2026-97631</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/533/large.webp" srcset="/threat-desk/assets/media/533/card.webp 480w, /threat-desk/assets/media/533/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-97631" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Google and Anthropic stated that their AI models independently discovered a critical vulnerability in EDK II&#x27;s network-boot code. The flaw, tracked as CVE-2026-97631, was identified months before its disclosure in October. According to the companies, the bug allows an attacker with network access to a machine during boot to execute code before the operating system loads.</p><p>The National Vulnerability Database describes the issue as an out-of-bounds write and buffer overflow in the BIOS, resulting from an incorrect calculation of buffer size. Successful exploitation can lead to arbitrary code execution and impact confidentiality, integrity, and availability. The vulnerability carries a CVSS 4.0 base score of 9.5 (critical).</p><p>CISA has not listed CVE-2026-97631 in its Known Exploited Vulnerabilities Catalog, indicating no confirmed active exploitation in the wild at this time. The discovery highlights the increasing role of AI in identifying legacy firmware vulnerabilities that traditional methods may have missed.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">EDK II (BIOS/UEFI)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Monitor vendor advisories for EDK II updates addressing CVE-2026-97631.</li><li>Restrict network access to machines during the boot process where possible.</li><li>Review firmware integrity and Secure Boot configurations on critical infrastructure.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html" rel="noopener">The Hacker News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-97631" rel="noopener">Official record for CVE-2026-97631 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

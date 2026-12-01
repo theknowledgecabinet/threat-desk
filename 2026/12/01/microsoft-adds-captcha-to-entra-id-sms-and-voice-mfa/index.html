@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft adds CAPTCHA to Entra ID SMS and voice MFA · Threat Desk</title>
+<meta name="description" content="Microsoft is deploying risk-based anti-bot checks to block automated fraud targeting telephony-based multifactor authentication.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Microsoft adds CAPTCHA to Entra ID SMS and voice MFA">
+<meta property="og:description" content="Microsoft is deploying risk-based anti-bot checks to block automated fraud targeting telephony-based multifactor authentication.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/01/microsoft-adds-captcha-to-entra-id-sms-and-voice-mfa/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/547/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#2563eb" href="/threat-desk/section/advisories/">Advisories</a>
+<time datetime="2026-12-01T17:45:07+00:00">2026-12-01 17:45 UTC</time></div>
+<h1>Microsoft adds CAPTCHA to Entra ID SMS and voice MFA</h1>
+<p class="standfirst">Microsoft is deploying risk-based anti-bot checks to block automated fraud targeting telephony-based multifactor authentication.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/547/large.webp" srcset="/threat-desk/assets/media/547/card.webp 480w, /threat-desk/assets/media/547/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Office reception with CAPTCHA verification on a tablet" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Microsoft stated that starting mid-November 2026, Microsoft Entra ID will add risk-based CAPTCHA verification for SMS and voice MFA to prevent automated fraud. Users relying on these methods may be asked to complete an anti-bot verification step before a verification code is sent or a call is initiated. This change applies to Microsoft 365 customers using text messages or voice for Entra ID MFA and triggers only for attempts flagged as potential automated fraud.</p><p>The implementation uses Arkose Labs authentication verification challenges. Microsoft warned that restrictive firewalls, proxies, or web filtering settings may prevent SMS or voice MFA if the verification experience cannot load. Administrators must allow outbound HTTPS traffic on TCP port 443 from user devices to required arkoselabs.com endpoints to ensure the challenges complete successfully.</p><p>This rollout follows Microsoft’s earlier reminder to migrate users to phishing-resistant methods, such as passkeys, FIDO2 security keys, and QR code authentication. Microsoft noted that SMS and voice authentication will be retired in February 2027 for workforce tenant scenarios, though this does not apply to Azure AD B2C or Microsoft Entra External ID customer identity scenarios.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Microsoft Entra ID, Microsoft 365 customers using SMS or voice MFA</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Allow outbound HTTPS traffic on TCP port 443 to arkoselabs.com endpoints.</li><li>Review firewall and proxy settings to ensure the CAPTCHA verification experience loads.</li><li>Migrate users to phishing-resistant methods like passkeys or FIDO2 security keys before February 2027.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/" rel="noopener">BleepingComputer</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
