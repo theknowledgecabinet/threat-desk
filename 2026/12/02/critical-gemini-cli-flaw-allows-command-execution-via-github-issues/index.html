@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Critical Gemini CLI flaw allows command execution via GitHub issues · Threat Desk</title>
+<meta name="description" content="CVE-2026-85259 in legacy Gemini CLI workflows permits unauthenticated remote attackers to execute commands and read files through crafted issue text.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Critical Gemini CLI flaw allows command execution via GitHub issues">
+<meta property="og:description" content="CVE-2026-85259 in legacy Gemini CLI workflows permits unauthenticated remote attackers to execute commands and read files through crafted issue text.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/02/critical-gemini-cli-flaw-allows-command-execution-via-github-issues/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/580/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-02T16:37:40+00:00">2026-12-02 16:37 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Critical Gemini CLI flaw allows command execution via GitHub issues</h1>
+<p class="standfirst">CVE-2026-85259 in legacy Gemini CLI workflows permits unauthenticated remote attackers to execute commands and read files through crafted issue text.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-85259" rel="noopener">CVE-2026-85259</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/580/large.webp" srcset="/threat-desk/assets/media/580/card.webp 480w, /threat-desk/assets/media/580/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-85259" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Google published a critical vulnerability, CVE-2026-85259, on 1 December 2026, affecting automated triage workflows in Gemini CLI and the run-gemini-cli GitHub Action. The flaw, rated 10.0 on the CVSS v4.0 scale, allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files by submitting crafted GitHub issue inputs. The attack vector relies on environment variables such as ISSUE_TITLE and ISSUE_BODY passing untrusted text into model prompts within workflows that grant shell access.</p><p>The vulnerability affects versions prior to 12 May 2026. While the attack does not require repository privileges or runner access, the attacker must be able to submit text that reaches an affected workflow. Commands execute with the permissions available to the workflow job; if a GITHUB_TOKEN with write access is supplied, an attacker could potentially modify repository content. Ostorlab reported no public proof of concept or known exploitation as of 2 December 2026, and CISA has not listed the CVE as known exploited.</p><p>Google’s patch added persist-credentials: false across 33 workflow files to prevent checkout from saving credentials, though this does not block access to explicitly supplied tokens. Maintainers are advised to update the CLI, action, and copied templates to hardened revisions from 12 May 2026 or later, as updating the package alone does not update workflow files.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Update the CLI, action, and copied workflow templates to hardened revisions from 12 May 2026 or later.</li><li>Pin the run-gemini-cli action to a verified full commit SHA.</li><li>Remove unnecessary run_shell_command access and --yolo settings from workflow configurations.</li><li>Review past workflow runs for unexpected commands and rotate credentials potentially exposed during affected runs.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/gemini-cli-security-flaw/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-85259" rel="noopener">Official record for CVE-2026-85259 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

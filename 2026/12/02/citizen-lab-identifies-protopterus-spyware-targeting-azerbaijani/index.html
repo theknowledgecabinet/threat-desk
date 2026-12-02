@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citizen Lab identifies Protopterus spyware targeting Azerbaijani civil society · Threat Desk</title>
+<meta name="description" content="Researchers identified a custom Windows spyware campaign using WhatsApp and Facebook to target think tanks and political prisoners&#x27; families, with no direct overlap to previous operations.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Citizen Lab identifies Protopterus spyware targeting Azerbaijani civil society">
+<meta property="og:description" content="Researchers identified a custom Windows spyware campaign using WhatsApp and Facebook to target think tanks and political prisoners&#x27; families, with no direct overlap to previous operations.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/02/citizen-lab-identifies-protopterus-spyware-targeting-azerbaijani/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/593/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-02T16:41:05+00:00">2026-12-02 16:41 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span></div>
+<h1>Citizen Lab identifies Protopterus spyware targeting Azerbaijani civil society</h1>
+<p class="standfirst">Researchers identified a custom Windows spyware campaign using WhatsApp and Facebook to target think tanks and political prisoners&#x27; families, with no direct overlap to previous operations.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/593/large.webp" srcset="/threat-desk/assets/media/593/card.webp 480w, /threat-desk/assets/media/593/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Spyware lure disguised as a WhatsApp notification over a dark pond" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Citizen Lab and Access Now identified a Windows spyware named Protopterus used to target members of Azerbaijani civil society, including the Khar Center and spouses of political prisoners. The operators used WhatsApp, Facebook Messenger, and email to send links disguised as appeals regarding political prisoners or project proposals. Investigators described this as a phishing campaign, noting that the messaging platforms served as delivery channels rather than being exploited via a software flaw.</p><p>Once installed, the malware recorded keystrokes, copied clipboard contents, and stole files. The 2024 sample took recurring screenshots, while the newer version added the ability to record audio from applications. Both versions used the Windows registry for persistence and communicated with remote servers to exfiltrate data stored in a temporary folder. The researchers assessed that the operator was most likely part of, or taking direction from, the Azerbaijani government, though they did not identify a specific group or individual.</p><p>The timeline places WhatsApp and Facebook messages to one target in November and December 2025, followed by Facebook messages and email to another target in January 2026. Reports of suspicious messages continued into October. Links led to password-protected archives on compromised websites containing decoy documents and a malicious Windows script. The script downloaded and installed the spyware when executed. Citizen Lab found no direct overlap in files or infrastructure with earlier campaigns against Azerbaijani civil society, but the narrow targeting suggests a continuing interest in monitoring dissent.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Windows</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Verify unexpected requests through a separate, trusted channel before opening links or archives.</li><li>Check for the presence of the %TEMP%\edge_diagnostics folder and associated mutexes on potentially targeted systems.</li><li>Seek a professional review for any Windows device suspected of being targeted.</li><li>Monitor for the provided SHA-256 hashes of the Protopterus executables and phishing archives.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/hackers-use-whatsapp-and-facebook/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

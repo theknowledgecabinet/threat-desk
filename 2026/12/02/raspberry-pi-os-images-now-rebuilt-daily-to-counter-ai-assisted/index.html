@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raspberry Pi OS images now rebuilt daily to counter AI-assisted attacks · Threat Desk</title>
+<meta name="description" content="Raspberry Pi has shifted to daily OS image updates and removed default browsers to mitigate risks from AI-enabled exploitation of known vulnerabilities.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Raspberry Pi OS images now rebuilt daily to counter AI-assisted attacks">
+<meta property="og:description" content="Raspberry Pi has shifted to daily OS image updates and removed default browsers to mitigate risks from AI-enabled exploitation of known vulnerabilities.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/02/raspberry-pi-os-images-now-rebuilt-daily-to-counter-ai-assisted/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/605/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-02T16:46:03+00:00">2026-12-02 16:46 UTC</time><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Raspberry Pi OS images now rebuilt daily to counter AI-assisted attacks</h1>
+<p class="standfirst">Raspberry Pi has shifted to daily OS image updates and removed default browsers to mitigate risks from AI-enabled exploitation of known vulnerabilities.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/605/large.webp" srcset="/threat-desk/assets/media/605/card.webp 480w, /threat-desk/assets/media/605/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Students near a school, flickering smart kiosk, cracked sidewalk" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Raspberry Pi now rebuilds its Raspberry Pi OS download images daily, a change from the previous practice of refreshing images only after significant changes, typically every few months. Simon Long of Raspberry Pi stated that leaving older images un-updated could expose new users to well-known security holes, describing it as &quot;irresponsible&quot; to continue offering downloads in that state. He linked the urgency to AI tools, which he said allow inexperienced attackers to find and exploit flaws, with dozens of new software problems found every day.</p><p>Chromium and Firefox have been removed from the default OS images. These browsers, which currently receive weekly updates, are now opt-in. The first-boot wizard offers to install one of them or no browser at all. If a user skips this step or preconfigures the image without a browser, a small utility runs when a link is opened, offering to install Chromium or Firefox before proceeding. This ensures a Pi set up without a browser has no browser bugs to exploit.</p><p>Due to the daily build cycle, the version number is no longer displayed on the boot splash screen. A new About page in the Control Centre now shows the Raspberry Pi OS version, the original download date, and the last update date. A fresh download includes fixes released within the last couple of days, but Long recommends updating approximately once a day via the desktop update icon or using apt update and apt full-upgrade.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Raspberry Pi OS images (all versions prior to the daily rebuild implementation)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Download the latest Raspberry Pi OS image daily to ensure it includes recent security fixes.</li><li>Install Chromium or Firefox only if required, as they are no longer included by default.</li><li>Check the Control Centre&#x27;s About page to verify the OS version and last update date.</li><li>Perform system updates approximately once a day using apt update and apt full-upgrade.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/" rel="noopener">Help Net Security</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

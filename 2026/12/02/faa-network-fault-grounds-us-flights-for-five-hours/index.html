@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAA network fault grounds US flights for five hours · Threat Desk</title>
+<meta name="description" content="A router installation error at a remote site triggered a nationwide ground stop affecting 1.5 million passengers, exposing design weaknesses in the FAA&#x27;s telecom infrastructure.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="FAA network fault grounds US flights for five hours">
+<meta property="og:description" content="A router installation error at a remote site triggered a nationwide ground stop affecting 1.5 million passengers, exposing design weaknesses in the FAA&#x27;s telecom infrastructure.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/02/faa-network-fault-grounds-us-flights-for-five-hours/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/599/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#7c3aed" href="/threat-desk/section/incidents/">Incidents and breaches</a>
+<time datetime="2026-12-02T16:44:31+00:00">2026-12-02 16:44 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-warn">MITIGATION ONLY</span></div>
+<h1>FAA network fault grounds US flights for five hours</h1>
+<p class="standfirst">A router installation error at a remote site triggered a nationwide ground stop affecting 1.5 million passengers, exposing design weaknesses in the FAA&#x27;s telecom infrastructure.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/599/large.webp" srcset="/threat-desk/assets/media/599/card.webp 480w, /threat-desk/assets/media/599/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Airport terminal with stranded passengers and dark flight boards" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Federal Aviation Administration (FAA) chief Bryan Bedford told a House aviation subcommittee on 1 December that a network failure began at approximately 3:30 p.m. Eastern time on 13 November, halting nearly all US flight departures for nearly five hours. The incident resulted in more than 18,000 cancellations over three days and affected over 1.5 million passengers, though approximately 3,500 airborne aircraft landed safely.</p><p>The outage was caused by an L3Harris Technologies technician installing equipment at a remote site in El Dorado, Arkansas. The technician proceeded despite configuration problems and an unknown fault in the main fibre-optic line, triggering a flood of network messages through a backup copper line. This surge overwhelmed equipment carrying radar data and communications, rendering services unreliable at 17 of the FAA’s 22 regional air traffic control centres.</p><p>Accounts released so far indicate an internal failure rather than a cyberattack. L3Harris stated that two types of routers were incompatible and that a recent switch from copper to fibre exacerbated the issue. The equipment, supplied by Juniper Networks (part of Hewlett Packard Enterprise), was designed to link older circuits to modern data networks. HPE CEO Antonio Neri said the device worked as configured, and the findings do not link the outage to the separate Juniper PTX vulnerability disclosed earlier in 2026.</p><p>The FAA has disabled the function involved in the outage on the triggering equipment and more than 60 other Juniper devices, and has paused new installations. Bedford stated that the failure exposed a hidden weakness in the network’s design, and the agency is checking other parts of the system for similar problems.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Juniper Networks routers (specific models not named); FAA telecom network</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Audit network configurations for compatibility between legacy and modern hardware.</li><li>Verify that backup paths do not propagate failure floods from primary lines.</li><li>Review recent hardware installations for undocumented faults or configuration errors.</li><li>Ensure change management processes include validation of fibre-optic line integrity before activation.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/faa-reveals-network-flaw/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
