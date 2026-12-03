@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOCRadar finds 737,793 payment cards on AI-assisted attack server · Threat Desk</title>
+<meta name="description" content="Researchers identified an exposed server containing bulk card data stolen from three payment processors via AI-driven vulnerability discovery and exploitation.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="SOCRadar finds 737,793 payment cards on AI-assisted attack server">
+<meta property="og:description" content="Researchers identified an exposed server containing bulk card data stolen from three payment processors via AI-driven vulnerability discovery and exploitation.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/03/socradar-finds-737-793-payment-cards-on-ai-assisted-attack-server/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/634/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-03T09:03:26+00:00">2026-12-03 09:03 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-bad">EXPLOITED</span></div>
+<h1>SOCRadar finds 737,793 payment cards on AI-assisted attack server</h1>
+<p class="standfirst">Researchers identified an exposed server containing bulk card data stolen from three payment processors via AI-driven vulnerability discovery and exploitation.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/634/large.webp" srcset="/threat-desk/assets/media/634/card.webp 480w, /threat-desk/assets/media/634/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Exposed server with stolen payment cards and warning symbol" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>SOCRadar’s Threat Research Unit (STRU) discovered an exposed attacker server (108.61.198[.]194) hosting stolen payment data, custom tools, and logs from two open-source AI attack frameworks, Strix and Cairn. The server contained 737,793 unique payment card numbers that passed format checks, including 400,250 unexpired cards and 184,965 with security codes (CVVs). SOCRadar stated that card data was breached across three payment processors, with the largest compromise occurring at a Spanish platform where the React2Shell vulnerability was exploited to recover encryption keys and decrypt stored cards.</p><p>The operator used Strix to run 28 security tests against 26 payment and affiliate providers between 17 and 25 November, utilising 7.44 billion tokens and reporting 105 vulnerabilities, including three critical flaws. SOCRadar assessed with medium confidence that the Cairn framework likely carried out the large-scale card thefts, dividing goals into numbered tasks executed by coding agents. The stolen data was packaged in fullz-format files and transferred to a drop host, with logs suggesting the data may have been prepared for a third-party buyer, although no evidence of an actual sale was found.</p><p>Beyond payment data, the stolen files included names, addresses, phone numbers, hashed passwords, and Telegram account information. SOCRadar noted that the operator used Tor, proxy services, and Vultr hosting to obscure their location, and switched to an AI model with fewer safety restrictions for the final four runs. The organisation has notified the affected entities and did not contact victim or attacker systems during its analysis.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Three payment processors (one Spanish, one UK, one serving the Russian market); nine affected organisations total</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Patch public checkout components.</li><li>Protect encryption keys in dedicated hardware or secure enclaves rather than standard storage.</li><li>Monitor for unauthorised access to cloud access tokens and partner API keys.</li><li>Review logs for AI-assisted reconnaissance patterns and unusual token usage.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://securityaffairs.com/204347/uncategorized/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html" rel="noopener">Security Affairs</a></li><li><a href="https://securityaffairs.com/204347/cyber-crime/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html" rel="noopener">Security Affairs</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
