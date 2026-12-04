@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhantomScan intrusion chain abuses signed Canon utility for DLL sideloading · Threat Desk</title>
+<meta name="description" content="Researchers identified an intrusion chain that uses a legitimate Canon scanning utility to load malicious code via DLL sideloading, targeting 64-bit Windows systems.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="PhantomScan intrusion chain abuses signed Canon utility for DLL sideloading">
+<meta property="og:description" content="Researchers identified an intrusion chain that uses a legitimate Canon scanning utility to load malicious code via DLL sideloading, targeting 64-bit Windows systems.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/04/phantomscan-intrusion-chain-abuses-signed-canon-utility-for-dll/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/748/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-04T17:19:46+00:00">2026-12-04 17:19 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span></div>
+<h1>PhantomScan intrusion chain abuses signed Canon utility for DLL sideloading</h1>
+<p class="standfirst">Researchers identified an intrusion chain that uses a legitimate Canon scanning utility to load malicious code via DLL sideloading, targeting 64-bit Windows systems.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/748/large.webp" srcset="/threat-desk/assets/media/748/card.webp 480w, /threat-desk/assets/media/748/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Office meeting room with infected computer and Canon scanner" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>LevelBlue’s SpiderLabs researchers identified a malware loader dubbed PhantomScan, which abuses a digitally signed Canon utility to execute malicious code on 64-bit Windows PCs. The intrusion chain begins with a password-protected RAR attachment sent within an existing business email conversation, containing a Windows shortcut disguised as a PDF. Opening the shortcut launches a script that starts the Canon utility, CNMFSUT6.EXE, which then loads an unsigned companion library, CNMFSUR6.DLL, to run the malicious payload in memory.</p><p>The technique relies on DLL sideloading, where a legitimate program loads a malicious dynamic-link library instead of the expected one. In the observed behaviour, the library read an encoded payload into memory and deleted the original payload file. The loader attempted to write to the system-wide Windows registry but fell back to the current user’s registry when access was denied, allowing it to continue without administrator privileges. After an unsuccessful attempt to launch Windows Mail, the loader started Windows Media Player in a suspended state, with memory changes consistent with tampering with a Windows startup routine.</p><p>LevelBlue did not attribute the activity to a known threat actor, and the name PhantomScan was used by researcher Maor Gabay for the observed intrusion chain rather than an established malware family. The researchers recovered no additional payload, leaving the attackers’ ultimate objective unknown, and found no evidence that the chain successfully disabled endpoint security tools. Ten refused connection attempts were recorded to a suspected command-and-control IP address, but no TCP connection completed.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">64-bit Windows PCs; Canon MF Network Scan Utility version 1.02 (CNMFSUT6.EXE)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Monitor for the Canon utility running from unexpected, user-writable folders and loading an unsigned CNMFSUR6.DLL.</li><li>Check whether a script launched the utility and whether Windows Media Player started around the same time.</li><li>Review email records alongside endpoint and network logs to identify delivery and execution.</li><li>Preserve volatile memory before remediation, as the loader deletes its encoded payload during execution.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/phantomscan-malware/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenVPN 2.7.10 patches three flaws including server crash and privilege escalation · Threat Desk</title>
+<meta name="description" content="The OpenVPN project released version 2.7.10 on 2 December 2026 to address three vulnerabilities that can crash servers, consume CPU resources, or allow privilege escalation on non-Windows systems.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="OpenVPN 2.7.10 patches three flaws including server crash and privilege escalation">
+<meta property="og:description" content="The OpenVPN project released version 2.7.10 on 2 December 2026 to address three vulnerabilities that can crash servers, consume CPU resources, or allow privilege escalation on non-Windows systems.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/04/openvpn-2-7-10-patches-three-flaws-including-server-crash-and/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/765/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-04T17:26:52+00:00">2026-12-04 17:26 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>OpenVPN 2.7.10 patches three flaws including server crash and privilege escalation</h1>
+<p class="standfirst">The OpenVPN project released version 2.7.10 on 2 December 2026 to address three vulnerabilities that can crash servers, consume CPU resources, or allow privilege escalation on non-Windows systems.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-142094" rel="noopener">CVE-2026-142094</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-135412" rel="noopener">CVE-2026-135412</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-142125" rel="noopener">CVE-2026-142125</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/765/large.webp" srcset="/threat-desk/assets/media/765/card.webp 480w, /threat-desk/assets/media/765/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-135412, CVE-2026-142094, CVE-2026-142125" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>CVE-2026-142094 allows a device on the same network link or an authenticated TAP-mode client to crash the server by sending malformed UDP traffic. This can drop active tunnels and prevent new connections until the service recovers. The issue is distinct from a similar vulnerability patched in 2025 that affected servers configured with tls-crypt-v2.</p><p>CVE-2026-135412 affects builds using Mbed TLS, where an oversized certificate serial number during the handshake can keep the processor busy before authentication. The update rejects serial numbers longer than 40 bytes, a limit that does not affect compliant certificates as the standard limits them to 20 bytes. This can leave the process running but unable to serve legitimate connections.</p><p>CVE-2026-142125 is a privilege escalation issue affecting the --dns-updown option and its helper script on non-Windows systems. The release notes do not establish that an unauthenticated internet attacker can gain root on a default server, but the feature can be abused to gain permissions beyond those already held. Administrators should check if their profiles use this option, as it is separate from a 2025 DNS script injection vulnerability.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">OpenVPN Community Edition prior to 2.7.10; builds using Mbed TLS; non-Windows systems using --dns-updown</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Upgrade OpenVPN Community Edition to version 2.7.10 or later.</li><li>Check vendor update channels for distribution packages or OpenVPN Access Server.</li><li>Verify the running service version and reconnect a test client after patching.</li><li>Confirm that internal DNS names still resolve over the VPN.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/openvpn-server-crash-vulnerability/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

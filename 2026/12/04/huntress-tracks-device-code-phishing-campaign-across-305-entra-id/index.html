@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huntress tracks device code phishing campaign across 305 Entra ID tenants · Threat Desk</title>
+<meta name="description" content="Attackers registered 468 rogue devices in Microsoft Entra ID to maintain persistent access via Primary Refresh Tokens, bypassing password resets and Conditional Access policies.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Huntress tracks device code phishing campaign across 305 Entra ID tenants">
+<meta property="og:description" content="Attackers registered 468 rogue devices in Microsoft Entra ID to maintain persistent access via Primary Refresh Tokens, bypassing password resets and Conditional Access policies.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/04/huntress-tracks-device-code-phishing-campaign-across-305-entra-id/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/734/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-04T17:14:31+00:00">2026-12-04 17:14 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span><span class="chip chip-warn">MITIGATION ONLY</span></div>
+<h1>Huntress tracks device code phishing campaign across 305 Entra ID tenants</h1>
+<p class="standfirst">Attackers registered 468 rogue devices in Microsoft Entra ID to maintain persistent access via Primary Refresh Tokens, bypassing password resets and Conditional Access policies.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/734/large.webp" srcset="/threat-desk/assets/media/734/card.webp 480w, /threat-desk/assets/media/734/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Rogue device in a library, glowing with malicious code" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Huntress reported that a device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organisations during November 2026. The devices, tied to 326 user identities, used a naming convention of “MH-” followed by 16 uppercase hexadecimal characters. The campaign abused the device code sign-in method, intended for devices that can’t easily handle a password prompt, such as smart TVs and printers, to trick victims into authorising access to their accounts.</p><p>Once victims entered the code, attackers obtained access and refresh tokens linked to the Microsoft Authentication Broker app. Using an automated Python script and the open-source ROADtools toolkit, the threat actor registered new devices in the victims&#x27; Entra ID environments. This process generated Primary Refresh Tokens (PRTs), which allow single sign-on to Microsoft services and persist even after password changes. Huntress noted that the PRTs satisfied Conditional Access policies requiring registered devices, granting access to Office, OneDrive, SharePoint, and Exchange.</p><p>All rogue devices reported Windows build 10.0.19041.928, the default build hardcoded in ROADtools, a toolkit designed for both offensive and defensive security work. Huntress observed that sign-ins were routed through residential proxy networks, primarily from US and UK broadband connections, with no single IP address targeting more than two victims. The company has not attributed the activity to a known threat actor, though Microsoft documented a similar attack chain linked to Storm-2372 in February 2025.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Microsoft Entra ID; Windows build 10.0.19041.928 (default in ROADtools)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Delete rogue devices from Entra ID to invalidate Primary Refresh Tokens.</li><li>Revoke user sessions and reset account credentials.</li><li>Limit device registration permissions and require MFA for device registration.</li><li>Block device code authentication via Conditional Access policies where possible.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/" rel="noopener">Help Net Security</a></li><li><a href="https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/" rel="noopener">BleepingComputer</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cisco patches high-severity SSRF flaw in Finesse · Threat Desk</title>
+<meta name="description" content="Cisco has released fixes for a high-severity server-side request forgery vulnerability in Cisco Finesse that allows unauthenticated remote attackers to access sensitive information.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Cisco patches high-severity SSRF flaw in Finesse">
+<meta property="og:description" content="Cisco has released fixes for a high-severity server-side request forgery vulnerability in Cisco Finesse that allows unauthenticated remote attackers to access sensitive information.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/04/cisco-patches-high-severity-ssrf-flaw-in-finesse/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/730/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-04T17:13:57+00:00">2026-12-04 17:13 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Cisco patches high-severity SSRF flaw in Finesse</h1>
+<p class="standfirst">Cisco has released fixes for a high-severity server-side request forgery vulnerability in Cisco Finesse that allows unauthenticated remote attackers to access sensitive information.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-20362" rel="noopener">CVE-2026-20362</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/730/large.webp" srcset="/threat-desk/assets/media/730/card.webp 480w, /threat-desk/assets/media/730/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-20362" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Cisco has published a security advisory for CVE-2026-20362, a server-side request forgery (SSRF) vulnerability in the web-based management interface of Cisco Finesse. The flaw, caused by improper input validation for specific HTTP requests, permits an unauthenticated, remote attacker to send a crafted request to an affected device. A successful exploit could allow the attacker to obtain limited sensitive information for services associated with the device.</p><p>The vulnerability is rated with a CVSS 3.1 base score of 7.2 (High). Cisco’s Product Security Incident Response Team (PSIRT) is not aware of any malicious use of the vulnerability, although it notes that a public announcement is available. The company has confirmed that Cisco Unified Intelligence Center is not affected.</p><p>Cisco has released software updates to address the issue and states that no workarounds are available. The advisory, first published on 7 October 2026, was updated on 3 December 2026 to include fixed release information for the 12.6 software train. Cisco credits Noah King and Brandon Peterson of Horizon3 with reporting the vulnerability.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Cisco Finesse (12.5 and earlier, 12.6, 15.0); Cisco Unified CCX (12.5 and earlier, 15.0); Cisco Packaged CCE; Cisco Unified CCE</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Upgrade Cisco Finesse to version 12.6(2) ES09 or 15.0(1) SU2 ES1.</li><li>Upgrade Cisco Unified CCX to version 15.0(1) SU1.</li><li>Migrate from Cisco Finesse 12.5 and earlier to a fixed release.</li><li>Upgrade the Cisco Finesse component for Packaged CCE and Unified CCE deployments.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Finesse%20Server-Side%20Request%20Forgery%20Vulnerability%26vs_k=1" rel="noopener">Cisco security advisories</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-20362" rel="noopener">Official record for CVE-2026-20362 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vBulletin2Shell: Critical flaw allows unauthenticated RCE · Threat Desk</title>
+<meta name="description" content="A critical PHP object injection vulnerability in vBulletin allows unauthenticated attackers to execute operating system commands on self-hosted forums, with a public proof-of-concept available.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="vBulletin2Shell: Critical flaw allows unauthenticated RCE">
+<meta property="og:description" content="A critical PHP object injection vulnerability in vBulletin allows unauthenticated attackers to execute operating system commands on self-hosted forums, with a public proof-of-concept available.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/04/vbulletin2shell-critical-flaw-allows-unauthenticated-rce/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/732/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-04T17:14:13+00:00">2026-12-04 17:14 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>vBulletin2Shell: Critical flaw allows unauthenticated RCE</h1>
+<p class="standfirst">A critical PHP object injection vulnerability in vBulletin allows unauthenticated attackers to execute operating system commands on self-hosted forums, with a public proof-of-concept available.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-137330" rel="noopener">CVE-2026-137330</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/732/large.webp" srcset="/threat-desk/assets/media/732/card.webp 480w, /threat-desk/assets/media/732/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-137330" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Security researcher Duarte Santos disclosed CVE-2026-137330, a critical vulnerability in vBulletin forum software that enables unauthenticated remote code execution. The flaw, named vBulletin2Shell, stems from insecure deserialization (CWE-502) in the BBCode attachment settings processed by the contententry_editor render endpoint. Attackers can send a single POST request containing a crafted [ATTACH=CONFIG] tag with a serialized object chain, which is passed to PHP’s unserialize() function without class restrictions. This allows the execution of arbitrary PHP functions or operating system commands as the web server user.</p><p>The vulnerability carries a CVSS 3.1 score of 9.8 and a CVSS 4.0 score of 9.3. A public proof-of-concept exploit is available, and Santos noted that the command output is returned in the same response, encoded in base64. While no confirmed attacks have been reported as of 3 December 2026, and CISA has not listed the flaw in its Known Exploited Vulnerabilities Catalog, the presence of a public exploit makes immediate patching urgent for self-hosted administrators.</p><p>The flaw was fixed in vBulletin versions 6.2.2, 6.2.3, and 6.2.4 Patch Level 1, released on 19 November 2026. The update prevents the affected function call from rebuilding objects, thereby blocking the attack vector. vBulletin Cloud is patched automatically, requiring no customer action. Self-hosted administrators running older versions should upgrade to 6.2.4 Patch Level 1 and verify the installation, as the base version alone does not confirm the fix is present.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Upgrade self-hosted vBulletin instances to 6.2.4 Patch Level 1 immediately.</li><li>Verify that Patch Level 1 is installed, as the base version number does not confirm the fix.</li><li>Preserve web and application logs to investigate potential prior database access or suspicious activity.</li><li>Consider implementing a web application firewall rule to block POST requests to the vulnerable path if patching is delayed.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/critical-vbulletin2shell-flaw/" rel="noopener">Cyber Security News</a></li><li><a href="https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html" rel="noopener">Security Affairs</a></li><li><a href="https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html" rel="noopener">The Hacker News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-137330" rel="noopener">Official record for CVE-2026-137330 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

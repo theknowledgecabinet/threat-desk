@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP flaws allow command execution and AWS credential misuse · Threat Desk</title>
+<meta name="description" content="Researchers identified five high-severity vulnerabilities in Model Context Protocol projects, including a token validation flaw in the AWS API MCP Server that permits unauthorised cloud operations.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="MCP flaws allow command execution and AWS credential misuse">
+<meta property="og:description" content="Researchers identified five high-severity vulnerabilities in Model Context Protocol projects, including a token validation flaw in the AWS API MCP Server that permits unauthorised cloud operations.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/04/mcp-flaws-allow-command-execution-and-aws-credential-misuse/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/764/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-04T17:26:51+00:00">2026-12-04 17:26 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>MCP flaws allow command execution and AWS credential misuse</h1>
+<p class="standfirst">Researchers identified five high-severity vulnerabilities in Model Context Protocol projects, including a token validation flaw in the AWS API MCP Server that permits unauthorised cloud operations.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-115413" rel="noopener">CVE-2026-115413</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/764/large.webp" srcset="/threat-desk/assets/media/764/card.webp 480w, /threat-desk/assets/media/764/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-115413" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Alt Security researchers discovered five high-severity flaws across three Model Context Protocol (MCP) projects, including mcp-server-git, the AWS API MCP Server, and Ruflo’s ruvocal chat app. The issues involve server-side command execution, missing token audience validation, and server-side request forgery (SSRF).</p><p>In the AWS API MCP Server, tracked as CVE-2026-115413, the OAuth authentication mode failed to validate the token audience in versions 1.3.0 through 1.5.x. This allowed local users to run AWS operations using the server’s configured credentials via an access token issued to another application by the same identity provider. The flaw was rated with a CVSS 4.0 base score of 7.3 (high) and is not currently listed by CISA as known exploited.</p><p>The mcp-server-git flaws allowed commands to run with the server account’s permissions, potentially triggered by tools presented as read-only. Ruflo’s ruvocal chat app contained an SSRF flaw that could allow anonymous visitors to reach internal services if the chat page was public and login was disabled. All three projects have released fixes: mcp-server-git in version 2026.11.18, AWS API MCP Server in version 1.6.0, and Ruflo in version 3.71.4.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">mcp-server-git (fixed in 2026.11.18); AWS API MCP Server (versions 1.3.0 through 1.5.x, fixed in 1.6.0); Ruflo ruvocal chat app (fixed in 3.71.4)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Upgrade mcp-server-git to version 2026.11.18 or later.</li><li>Upgrade AWS API MCP Server to version 1.6.0 and configure the expected token audience or client ID.</li><li>Upgrade Ruflo ruvocal to version 3.71.4 or later.</li><li>Review which files, cloud resources, and internal services your MCP servers can reach.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/mcp-security-flaws/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115413" rel="noopener">Official record for CVE-2026-115413 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
