@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIST to accelerate post-quantum cryptography transition · Threat Desk</title>
+<meta name="description" content="NIST plans to tighten the phaseout schedule for quantum-vulnerable encryption following theoretical research by Anthropic, urging organisations to prioritise high-risk systems.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="NIST to accelerate post-quantum cryptography transition">
+<meta property="og:description" content="NIST plans to tighten the phaseout schedule for quantum-vulnerable encryption following theoretical research by Anthropic, urging organisations to prioritise high-risk systems.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/05/nist-to-accelerate-post-quantum-cryptography-transition/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/801/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#2563eb" href="/threat-desk/section/advisories/">Advisories</a>
+<time datetime="2026-12-05T09:24:31+00:00">2026-12-05 09:24 UTC</time></div>
+<h1>NIST to accelerate post-quantum cryptography transition</h1>
+<p class="standfirst">NIST plans to tighten the phaseout schedule for quantum-vulnerable encryption following theoretical research by Anthropic, urging organisations to prioritise high-risk systems.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/801/large.webp" srcset="/threat-desk/assets/media/801/card.webp 480w, /threat-desk/assets/media/801/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Hospital corridor with vulnerable medical devices showing warnings" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>The US National Institute of Standards and Technology (NIST) stated on 3 December that it will publish a tighter phaseout schedule for cryptography vulnerable to future quantum attacks. The agency urged public and private organisations to move their highest-risk systems to post-quantum cryptography first, following a 2 December advisory from the National Security Agency (NSA) urging US national security system operators to accelerate their transition.</p><p>The announcement follows research by Anthropic, which used an unreleased Claude model to identify a theoretical quantum attack on the mathematics behind NIST standards ML-KEM and ML-DSA. According to the source, the method improves on earlier approaches only for mathematical problems far larger than those used in practice and does not demonstrate how to break the standards at current operational settings. NIST remains confident in its post-quantum standards but says better analytical tools make it urgent to reassess the longevity of older methods.</p><p>The existing NIST transition roadmap, finalised in October, calls for phasing out quantum-vulnerable public-key methods such as RSA and elliptic-curve cryptography after 2030, with disallowance under NIST standards after 2035. Separate federal requirements already mandate earlier deadlines for sensitive government systems: the end of 2030 for establishing encryption keys and the end of 2031 for digital signatures. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have also called for faster adoption of NIST’s standards.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">RSA, elliptic-curve cryptography, ML-KEM, ML-DSA</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Inventory internet-facing services, VPNs, certificates, and software-signing systems to identify where older cryptography is used.</li><li>Ask vendors which products support NIST’s post-quantum standards and which require upgrades or replacement.</li><li>Track key establishment separately from digital signatures, as upgrading one does not automatically upgrade the other.</li><li>Prioritise connections carrying data that must remain private for years due to &#x27;harvest now, decrypt later&#x27; risks.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

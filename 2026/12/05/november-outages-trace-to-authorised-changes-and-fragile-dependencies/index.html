@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>November outages trace to authorised changes and fragile dependencies · Threat Desk</title>
+<meta name="description" content="A series of major disruptions affecting the FAA, NSA, and Microsoft resulted from routine operational changes interacting with underlying dependencies, exposing a lack of operational resilience.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="November outages trace to authorised changes and fragile dependencies">
+<meta property="og:description" content="A series of major disruptions affecting the FAA, NSA, and Microsoft resulted from routine operational changes interacting with underlying dependencies, exposing a lack of operational resilience.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/05/november-outages-trace-to-authorised-changes-and-fragile-dependencies/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/805/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#7c3aed" href="/threat-desk/section/incidents/">Incidents and breaches</a>
+<time datetime="2026-12-05T09:26:57+00:00">2026-12-05 09:26 UTC</time><span class="sev sev-high">HIGH</span></div>
+<h1>November outages trace to authorised changes and fragile dependencies</h1>
+<p class="standfirst">A series of major disruptions affecting the FAA, NSA, and Microsoft resulted from routine operational changes interacting with underlying dependencies, exposing a lack of operational resilience.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/805/large.webp" srcset="/threat-desk/assets/media/805/card.webp 480w, /threat-desk/assets/media/805/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Government control room with error display and blinking lights" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>According to Dark Reading, November 2026 saw a series of major disruptions impacting government, critical, and enterprise services. The incidents, which included an FAA ground stop, an NSA classified network crash, and a Microsoft outage, were caused by authorised operational changes rather than external attacks. In each case, a routine upgrade or tweak interacted with an underlying issue, and the failure to contain the blast radius led to widespread outages.</p><p>The FAA ground stop resulted from a contractor&#x27;s router installation during a fibre upgrade, while the NSA network crash stemmed from a PHP patch. Microsoft&#x27;s outage occurred when a network upgrade activated a dormant gateway bug that exhausted resources. Similar outages were reported at Allstate, United Airlines, Prudential, Apple, and JPMorgan Chase.</p><p>Experts cited in the report noted that the volume of vulnerabilities surfaced by AI tools creates pressure to patch rapidly, increasing the risk of mistakes. Qualys Threat Research Unit head Saeed Abbasi stated that &quot;more flaws found means more fixes shipped, and every fix is a change to a running system.&quot; SecurityScorecard CEO Aleksandr Yampolskiy anticipates that future vendor contracts will explicitly require staged rollouts, automated configuration checks, and tested rollback procedures to mitigate these risks.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">FAA, NSA, Microsoft, Allstate, United Airlines, Prudential, Apple, JPMorgan Chase</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Map dependencies to limit the blast radius of failures</li><li>Roll out changes in stages to contain mistakes to a single segment</li><li>Prioritise patching based on exploitation risk rather than sheer severity</li><li>Assign patches an environmental break-risk score considering system age and vendor support</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call" rel="noopener">Dark Reading</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

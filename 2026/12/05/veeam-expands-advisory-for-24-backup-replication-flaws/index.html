@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veeam expands advisory for 24 Backup &amp; Replication flaws · Threat Desk</title>
+<meta name="description" content="Veeam has detailed 20 additional vulnerabilities in Veeam Backup &amp; Replication, including a critical unauthenticated flaw that grants administrator access on Windows servers.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Veeam expands advisory for 24 Backup &amp; Replication flaws">
+<meta property="og:description" content="Veeam has detailed 20 additional vulnerabilities in Veeam Backup &amp; Replication, including a critical unauthenticated flaw that grants administrator access on Windows servers.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/05/veeam-expands-advisory-for-24-backup-replication-flaws/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/808/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-05T09:28:28+00:00">2026-12-05 09:28 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Veeam expands advisory for 24 Backup &amp; Replication flaws</h1>
+<p class="standfirst">Veeam has detailed 20 additional vulnerabilities in Veeam Backup &amp; Replication, including a critical unauthenticated flaw that grants administrator access on Windows servers.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-108144" rel="noopener">CVE-2026-108144</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-108145" rel="noopener">CVE-2026-108145</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-87904" rel="noopener">CVE-2026-87904</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-105479" rel="noopener">CVE-2026-105479</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-93027" rel="noopener">CVE-2026-93027</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-93025" rel="noopener">CVE-2026-93025</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-108142" rel="noopener">CVE-2026-108142</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-108146" rel="noopener">CVE-2026-108146</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/808/large.webp" srcset="/threat-desk/assets/media/808/card.webp 480w, /threat-desk/assets/media/808/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-105479, CVE-2026-108142, CVE-2026-108144" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Veeam expanded its security advisory KB4948 on 1 December 2026 to cover 24 flaws, seven of which are rated critical. The update details 20 additional vulnerabilities that were already fixed in version 13.1.2, released on 27 October. Veeam stated in the advisory that it has not observed active exploitation of these flaws.</p><p>The highest-rated issue, CVE-2026-108144, carries a CVSS 4.0 score of 9.5. It allows an unauthenticated remote attacker to obtain Backup Administrator privileges on a Windows-based backup server while an Enterprise Manager registration is pending. The flaw arises because the certificate update service trusts a certificate thumbprint supplied by the caller rather than deriving it from the certificate data, allowing an attacker to register their own certificate as the Enterprise Manager signing key.</p><p>Other critical flaws include CVE-2026-108145 and CVE-2026-87904, both scoring 9.4. CVE-2026-108145 permits a user with the Backup Operator role to execute arbitrary commands with the privileges of the Veeam Backup Service by modifying pre-job script options. CVE-2026-87904 allows code execution as the SYSTEM account. On Linux-based servers and the Veeam Software Appliance, CVE-2026-105479 allows an attacker holding an Updater token to run commands as root because files in an update bundle are processed before signature validation.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Veeam Backup &amp; Replication versions prior to 13.1.2 (build 13.1.2.57) and 13.2 (build 13.2.0.193); version 12.3.2 P4 (build 12.3.2.4934) fixes some but not all issues.</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Upgrade to Veeam Backup &amp; Replication version 13.1.2 or later, as version 13.0.3 does not fix the additional flaws.</li><li>If using Enterprise Manager, update that component first according to Veeam’s instructions.</li><li>Check the installed build number in the Veeam console under Help &gt; About.</li><li>For version 12 users, upgrade to a fixed version 13 build, as no version 12 patch will be released for CVE-2026-108146.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105479" rel="noopener">Official record for CVE-2026-105479 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-108142" rel="noopener">Official record for CVE-2026-108142 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-108144" rel="noopener">Official record for CVE-2026-108144 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-108145" rel="noopener">Official record for CVE-2026-108145 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

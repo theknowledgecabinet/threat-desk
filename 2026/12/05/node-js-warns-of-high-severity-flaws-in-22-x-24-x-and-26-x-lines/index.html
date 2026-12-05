@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Node.js warns of high-severity flaws in 22.x, 24.x, and 26.x lines · Threat Desk</title>
+<meta name="description" content="The Node.js project has issued an advance security alert for three LTS release lines, with patches expected on or shortly after 9 December 2026.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Node.js warns of high-severity flaws in 22.x, 24.x, and 26.x lines">
+<meta property="og:description" content="The Node.js project has issued an advance security alert for three LTS release lines, with patches expected on or shortly after 9 December 2026.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/05/node-js-warns-of-high-severity-flaws-in-22-x-24-x-and-26-x-lines/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/821/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-05T09:33:26+00:00">2026-12-05 09:33 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">NO PATCH YET</span></div>
+<h1>Node.js warns of high-severity flaws in 22.x, 24.x, and 26.x lines</h1>
+<p class="standfirst">The Node.js project has issued an advance security alert for three LTS release lines, with patches expected on or shortly after 9 December 2026.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/821/large.webp" srcset="/threat-desk/assets/media/821/card.webp 480w, /threat-desk/assets/media/821/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Smart traffic lights and delivery truck with glowing red light" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>The Node.js project issued a security alert on 2 December 2026, identifying high-severity flaws affecting the 26.x, 24.x, and 22.x release lines. Maintainers plan to publish updates on or shortly after Wednesday, 9 December 2026. The advance notice does not disclose the number of flaws, the specific components affected, or whether the issues are currently being exploited.</p><p>All three affected lines are under long-term support (LTS), with 26.x in Active LTS and 24.x and 22.x in Maintenance LTS. The project advises that end-of-life versions should also be treated as affected when a security release is issued, though unsupported lines such as 20.x and 25.x are not listed for the December updates. Teams still running them should plan a move to a supported line. This alert is separate from a November security release that fixed 16 other flaws.</p><p>Because the notice lacks CVE identifiers and specific version details, teams are advised to use the lead time to verify which Node.js version each production service actually runs. This includes checking deployed containers and build settings to ensure older runtimes are not pinned in images.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Node.js 26.x, 24.x, and 22.x</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Check the actual Node.js version running in production services and containers using node --version.</li><li>Review Dockerfiles and build settings for version pins that may retain older runtimes.</li><li>Monitor the Node.js security announcement mailing list for confirmation of the release date and details.</li><li>Plan a move to a supported line for any unsupported end-of-life versions.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/node-js-issues-security-alert/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

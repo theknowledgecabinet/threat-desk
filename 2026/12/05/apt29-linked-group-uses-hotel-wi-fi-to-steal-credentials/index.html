@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APT29-linked group uses hotel Wi-Fi to steal credentials · Threat Desk</title>
+<meta name="description" content="Microsoft disclosed the CaptiveCrunch campaign, in which actors linked to APT29 manipulated captive portals to deploy malware and harvest cloud access tokens.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="APT29-linked group uses hotel Wi-Fi to steal credentials">
+<meta property="og:description" content="Microsoft disclosed the CaptiveCrunch campaign, in which actors linked to APT29 manipulated captive portals to deploy malware and harvest cloud access tokens.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/05/apt29-linked-group-uses-hotel-wi-fi-to-steal-credentials/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/815/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-05T09:30:53+00:00">2026-12-05 09:30 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span></div>
+<h1>APT29-linked group uses hotel Wi-Fi to steal credentials</h1>
+<p class="standfirst">Microsoft disclosed the CaptiveCrunch campaign, in which actors linked to APT29 manipulated captive portals to deploy malware and harvest cloud access tokens.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/815/large.webp" srcset="/threat-desk/assets/media/815/card.webp 480w, /threat-desk/assets/media/815/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Wi-Fi network traps guests&#x27; devices in a web, stealing credentials." decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Microsoft first disclosed the CaptiveCrunch campaign on 31 July 2026, noting activity began in early May and resumed on 29 September. The group, tracked by Microsoft as Storm-2945 and by Google as UNC7005, is described by Google as a likely APT29 (Midnight Blizzard) sub-group. The campaign targeted travellers connecting to hotel and conference Wi-Fi networks.</p><p>The attackers manipulated DNS and unencrypted web traffic on affected guest networks to redirect users to malicious pages. These included fake sign-in pages and Microsoft device code phishing, which allowed attackers to obtain access tokens without passwords. The campaign also deployed two malware families: CornFlake, a remote-access trojan for Windows devices, and ChocoShell, an information stealer targeting browser passwords, cookies, and stored Wi-Fi credentials.</p><p>CYFIRMA researchers noted in a 3 December profile that the campaign is linked to APT29 through a sub-group rather than being attributed directly to the main group. The report does not announce a new wave of compromises but provides context for the ongoing activity. No specific indicators of compromise, such as file hashes or IP addresses, were published in the source material.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Windows devices, Microsoft Entra, Microsoft 365</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Switch to a trusted mobile hotspot if guest Wi-Fi requests work passwords, unexpected device codes, or software downloads.</li><li>Review Microsoft Entra sign-in logs for unexpected device-code activity and revoke affected sessions if a device code was approved.</li><li>Isolate endpoints and check for malware if users installed fake updates.</li><li>Restrict device-code sign-ins and app passwords to necessary workflows and require phishing-resistant multifactor authentication for high-risk staff.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/russian-apt29-linked-hackers/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

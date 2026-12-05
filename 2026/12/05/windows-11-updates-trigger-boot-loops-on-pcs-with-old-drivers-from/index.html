@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows 11 updates trigger boot loops on PCs with old drivers from Adobe and other programs · Threat Desk</title>
+<meta name="description" content="Microsoft confirmed that recent Windows 11 updates cause startup failures on systems with an outdated disc-burning driver installed by Adobe Photoshop Elements 9 and certain Roxio, Corel, and Sonic programs.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Windows 11 updates trigger boot loops on PCs with old drivers from Adobe and other programs">
+<meta property="og:description" content="Microsoft confirmed that recent Windows 11 updates cause startup failures on systems with an outdated disc-burning driver installed by Adobe Photoshop Elements 9 and certain Roxio, Corel, and Sonic programs.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/05/windows-11-updates-trigger-boot-loops-on-pcs-with-old-drivers-from/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/818/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#7c3aed" href="/threat-desk/section/incidents/">Incidents and breaches</a>
+<time datetime="2026-12-05T09:31:48+00:00">2026-12-05 09:31 UTC</time><span class="sev sev-medium">MEDIUM</span><span class="chip chip-bad">NO PATCH YET</span></div>
+<h1>Windows 11 updates trigger boot loops on PCs with old drivers from Adobe and other programs</h1>
+<p class="standfirst">Microsoft confirmed that recent Windows 11 updates cause startup failures on systems with an outdated disc-burning driver installed by Adobe Photoshop Elements 9 and certain Roxio, Corel, and Sonic programs.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/818/large.webp" srcset="/threat-desk/assets/media/818/card.webp 480w, /threat-desk/assets/media/818/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Retail store with frozen register and boot loop error" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Microsoft confirmed on 3 December 2026 that Windows 11 updates released on or after 28 October 2026 can prevent some PCs from starting. The company traced the issue to an older driver, PxHlpa64.sys version 3.1.16 or earlier, installed by Adobe Photoshop Elements 9 and certain Roxio, Corel, and Sonic disc-burning programs. The originating update is identified as KB5127936, which brought Windows 11 26H2 to OS build 26300.9818.</p><p>Affected systems may reboot repeatedly, freeze at the Windows logo, or open Automatic Repair. The issue occurs when virtualization-based security (VBS) is enabled, as Windows cannot load the older driver during startup. Microsoft lists Windows 11 versions 26H2, 26H1, 25H2, and 24H2 as affected, with no Windows Server versions listed. This incident is separate from a previous startup failure reported with an UNMOUNTABLE_BOOT_VOLUME error.</p><p>Microsoft advised users to update or remove the old driver rather than disabling VBS. If the system boots, users can check the driver version in C:\Windows\System32\drivers. If the system is stuck in the Windows Recovery Environment, users can rename the driver file to PxHlpa64.sys.old via Command Prompt to bypass the startup failure. Microsoft stated it is working on a fix for release in the coming days, without providing a specific date.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Windows 11 versions 26H2, 26H1, 25H2, and 24H2; PxHlpa64.sys version 3.1.16 or earlier</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Check the version of PxHlpa64.sys in C:\Windows\System32\drivers; if it is 3.1.16 or earlier, update the associated application or uninstall it.</li><li>If the PC is stuck in recovery, use Command Prompt to rename PxHlpa64.sys to PxHlpa64.sys.old to allow Windows to start.</li><li>Do not disable virtualization-based security (VBS) as a workaround; update or remove the driver instead.</li><li>Monitor for a Microsoft fix expected in the coming days.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/windows-11-pcs-keep-restarting/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
