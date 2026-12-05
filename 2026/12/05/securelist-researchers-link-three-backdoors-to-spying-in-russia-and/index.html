@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Securelist researchers link three backdoors to spying in Russia and Belarus · Threat Desk</title>
+<meta name="description" content="Researchers linked the toolset EAGERBEE, ShadowRelay, and PhantomNet to the group CoughingDown, noting evidence of cross-implant installation.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Securelist researchers link three backdoors to spying in Russia and Belarus">
+<meta property="og:description" content="Researchers linked the toolset EAGERBEE, ShadowRelay, and PhantomNet to the group CoughingDown, noting evidence of cross-implant installation.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/05/securelist-researchers-link-three-backdoors-to-spying-in-russia-and/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/849/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-05T16:40:32+00:00">2026-12-05 16:40 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span></div>
+<h1>Securelist researchers link three backdoors to spying in Russia and Belarus</h1>
+<p class="standfirst">Researchers linked the toolset EAGERBEE, ShadowRelay, and PhantomNet to the group CoughingDown, noting evidence of cross-implant installation.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/849/large.webp" srcset="/threat-desk/assets/media/849/card.webp 480w, /threat-desk/assets/media/849/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Research lab with unmarked envelope and flickering light" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Securelist researchers Anton Kargin and Konstantin Isakov reported that Chinese-speaking actors used three linked backdoors—EAGERBEE, ShadowRelay, and PhantomNet—to compromise organisations in Russia and Belarus. The campaign targeted government agencies, research institutions, and businesses, with EAGERBEE and ShadowRelay affecting dozens of entities. In one instance, investigators found evidence of attempts to steal documentation for specialised Russian software, though the report did not confirm the data was exfiltrated.</p><p>The 2026 version of PhantomNet appeared at fewer than ten organisations, all in Russia and within government, science, or education sectors. The findings connect some intrusions to the HelloNet campaign, but researchers did not establish that the same group ran the entire operation. In May 2026, attackers used a ShadowRelay session to install EAGERBEE and register it as a Windows service, demonstrating the use of one implant to deploy another.</p><p>EAGERBEE’s HiveMind plugin, previously undocumented, runs in memory and supports 52 commands, including system surveying and network reach. ShadowRelay added a remote command shell and file manager, both running in memory, and could relay communications between infected computers, including those without direct internet access. This capability means a host may be part of the intrusion even if its logs show no external connection.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Organisations in Russia and Belarus, including government agencies, research institutions, and businesses</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Check for files tied to WasmLoader and unexpected Windows service changes.</li><li>Review outbound connections to the listed IoCs, noting that a match should prompt a review of nearby hosts.</li><li>Investigate remote-access activity and check for the presence of multiple backdoor implants, as finding one does not indicate the full extent of access.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/chinese-speaking-hackers/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

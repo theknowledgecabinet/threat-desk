@@ -1,12 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-12-05T09:35:19+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-12-05T16:43:10+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/about/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/vulnerabilities/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/advisories/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/threats/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/incidents/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/policy/</loc></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/chrome-158-update-patches-229-flaws-including-21-critical/</loc><lastmod>2026-12-05T16:43:10+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/redwire-claims-lifestance-health-data-leak/</loc><lastmod>2026-12-05T16:42:46+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/sophos-median-enterprise-ransom-demand-nears-2m/</loc><lastmod>2026-12-05T16:42:28+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/microsoft-warns-of-softwareok-supply-chain-compromise/</loc><lastmod>2026-12-05T16:42:09+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/autonomous-ai-agent-targets-perplexity-infrastructure/</loc><lastmod>2026-12-05T16:41:48+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/perplexity-discloses-ai-driven-attack-with-48-000-requests-in-13/</loc><lastmod>2026-12-05T16:41:33+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/securelist-researchers-link-three-backdoors-to-spying-in-russia-and/</loc><lastmod>2026-12-05T16:40:32+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/fake-captcha-lures-users-into-installing-malware-via-clickfix/</loc><lastmod>2026-12-05T16:38:34+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/uk-bans-ransom-payments-for-public-sector-and-cni/</loc><lastmod>2026-12-05T16:37:23+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/claroty-study-finds-16-745-gaming-consoles-on-critical-ot-networks/</loc><lastmod>2026-12-05T16:37:06+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/water-utilities-face-expertise-and-funding-drought-amid-security/</loc><lastmod>2026-12-05T16:36:50+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/sans-survey-ai-accelerates-attacks-on-internet-exposed-ot-devices/</loc><lastmod>2026-12-05T16:36:29+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/aws-honeypot-records-94-actions-by-suspected-ai-agent-in-12-7-minutes/</loc><lastmod>2026-12-05T16:36:05+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/patchwork-uses-compromised-mailboxes-to-spread-badnews-malware/</loc><lastmod>2026-12-05T16:35:49+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/kaspersky-links-chinese-speaking-hackers-to-cyber-espionage-in-russia/</loc><lastmod>2026-12-05T16:35:24+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/veeam-service-provider-console-flaws-under-active-exploitation/</loc><lastmod>2026-12-05T16:34:49+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/ransomnews-analysis-suggests-breachforums-data-was-copied-during/</loc><lastmod>2026-12-05T16:33:03+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/woolworths-confirms-breach-of-14-million-customer-records/</loc><lastmod>2026-12-05T16:32:49+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/zscaler-routers-and-cameras-account-for-93-of-iot-attacks/</loc><lastmod>2026-12-05T09:35:19+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/dtek-kyiv-website-defaced-amid-russian-energy-strikes/</loc><lastmod>2026-12-05T09:33:49+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/node-js-warns-of-high-severity-flaws-in-22-x-24-x-and-26-x-lines/</loc><lastmod>2026-12-05T09:33:26+00:00</lastmod></url>

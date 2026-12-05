@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ransomnews analysis suggests BreachForums data was copied during admin handover · Threat Desk</title>
+<meta name="description" content="Ransomnews analysis of the BreachForums database dump indicates it was copied on 11 August during an administrator transition, contradicting the leaker&#x27;s claims of a November breach.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Ransomnews analysis suggests BreachForums data was copied during admin handover">
+<meta property="og:description" content="Ransomnews analysis of the BreachForums database dump indicates it was copied on 11 August during an administrator transition, contradicting the leaker&#x27;s claims of a November breach.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/05/ransomnews-analysis-suggests-breachforums-data-was-copied-during/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/839/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-05T16:33:03+00:00">2026-12-05 16:33 UTC</time><span class="sev sev-low">LOW</span></div>
+<h1>Ransomnews analysis suggests BreachForums data was copied during admin handover</h1>
+<p class="standfirst">Ransomnews analysis of the BreachForums database dump indicates it was copied on 11 August during an administrator transition, contradicting the leaker&#x27;s claims of a November breach.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/839/large.webp" srcset="/threat-desk/assets/media/839/card.webp 480w, /threat-desk/assets/media/839/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="" decoding="async"><figcaption></figcaption></figure>
+<div class="body"><p>Ransomnews analysed the BreachForums database package published on 1 December by a rival forum, Breached. The leaker, operating as “diencracked”, claimed the data was stolen in November in retaliation. However, Ransomnews found that all recent activity in the 1.48 GB SQL database and 319 MB code archive ends on 11 August, the day the previous administrator handed over control.</p><p>The logs show the administrator account “Hollow” renamed itself to “ley”, removed moderator privileges, and granted admin rights to a new account named “dien” on 11 August. A database dump was created using the root account at around 20:00 server time that evening, with the copy finishing at 20:59. Ransomnews states, “Read in order, this is a handover, not a break-in,” noting there is no evidence of a stolen session or external intrusion.</p><p>The dump contains 342,808 user accounts and 1,308,777 posts, figures consistent with data published by SOCRadar. The forum, running MyBB 1.8.40, had already shown signs of decline, with new registrations dropping from 9,046 in April 2026 to 12 in August. The leak appears to be part of a dispute between two clone forums claiming the name of the site seized by the FBI in 2024.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">BreachForums (bf.st), MyBB 1.8.40</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Verify the provenance of leaked data by checking internal logs and timestamps rather than relying on leaker claims.</li><li>Monitor for unauthorised administrator account changes or privilege escalations during staff transitions.</li><li>Ensure database dumps and sensitive code are not accessible via root accounts without strict access controls and audit trails.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html" rel="noopener">Security Affairs</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
