@@ -1,12 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-12-07T09:10:24+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-12-07T16:32:26+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/about/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/vulnerabilities/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/advisories/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/threats/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/incidents/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/policy/</loc></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/us-agencies-urge-rapid-shift-to-post-quantum-encryption/</loc><lastmod>2026-12-07T16:32:26+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/doj-prepares-revised-policy-on-arresting-journalists/</loc><lastmod>2026-12-07T16:31:57+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/gl-inet-admits-reverse-shells-on-customer-routers-during-breach/</loc><lastmod>2026-12-07T16:31:33+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/mixpanel-discloses-breach-via-third-party-software-vulnerability/</loc><lastmod>2026-12-07T16:31:18+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/bdms-confirms-cyberattacks-on-affiliated-hospitals/</loc><lastmod>2026-12-07T16:30:57+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/arctic-wolf-links-antifox-ai-tool-to-iis-and-aws-intrusions/</loc><lastmod>2026-12-07T16:30:32+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/microsoft-warns-of-exploited-exchange-server-spoofing-zero-day/</loc><lastmod>2026-12-07T16:30:16+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/patchwork-threat-actor-targets-123-organisations-with-badnews-backdoor/</loc><lastmod>2026-12-07T16:30:03+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/openmage-zero-day-exploited-to-install-web-shells/</loc><lastmod>2026-12-07T16:29:52+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/mitel-confirms-active-exploitation-of-micollab-and-mivb-svi-flaws/</loc><lastmod>2026-12-07T16:29:37+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/manageengine-applications-manager-critical-rce-flaw-patched/</loc><lastmod>2026-12-07T16:29:37+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/nhn-cloud-breach-via-nvidia-gpu-driver-flaw-hits-south-korean-ai-data/</loc><lastmod>2026-12-07T16:28:40+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/fake-adobe-update-emails-deliver-screenconnect-for-remote-control/</loc><lastmod>2026-12-07T16:28:15+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/cisa-warns-of-active-exploitation-of-critical-pingidm-flaws/</loc><lastmod>2026-12-07T16:28:00+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/polish-pm-reveals-nso-group-had-full-access-to-pegasus-data/</loc><lastmod>2026-12-07T16:27:38+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/google-formbox-server-side-template-injection-fixed/</loc><lastmod>2026-12-07T16:27:03+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/nsa-weighs-restrictions-on-ai-cryptography-research/</loc><lastmod>2026-12-07T16:26:00+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/interac-reports-ai-assisted-breach-of-back-office-reporting-tools/</loc><lastmod>2026-12-07T16:25:43+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/nrg-energy-confirms-customer-data-theft-in-sec-filing/</loc><lastmod>2026-12-07T16:25:27+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/telegram-voice-message-flaw-allows-remote-code-execution/</loc><lastmod>2026-12-07T16:25:02+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/stolen-payment-certificate-used-for-265-000-in-fraudulent-payouts/</loc><lastmod>2026-12-07T16:24:26+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/hashicorp-release-keys-stolen-in-ci-cd-compromise/</loc><lastmod>2026-12-07T16:24:10+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/lg-energy-solution-resumes-production-at-seven-plants-after/</loc><lastmod>2026-12-07T16:23:54+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/openai-and-anthropic-confirm-ai-models-found-internet-cryptography/</loc><lastmod>2026-12-07T16:23:37+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/artex-penetration-testing-framework-spreads-despite-takedown/</loc><lastmod>2026-12-07T09:10:24+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/doordash-discloses-ai-assisted-breach-exposing-user-contact-details/</loc><lastmod>2026-12-07T09:10:13+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/court-allows-negligence-claims-against-powerschool-subcontractor/</loc><lastmod>2026-12-07T09:09:59+00:00</lastmod></url>

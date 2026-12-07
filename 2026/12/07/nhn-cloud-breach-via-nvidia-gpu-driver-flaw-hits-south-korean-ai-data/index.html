@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NHN Cloud breach via NVIDIA GPU driver flaw hits South Korean AI data centre · Threat Desk</title>
+<meta name="description" content="An attacker exploited an unpatched NVIDIA GPU driver vulnerability to install malware on hypervisors at South Korea&#x27;s National AI Data Centre, raising concerns about lateral movement.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="NHN Cloud breach via NVIDIA GPU driver flaw hits South Korean AI data centre">
+<meta property="og:description" content="An attacker exploited an unpatched NVIDIA GPU driver vulnerability to install malware on hypervisors at South Korea&#x27;s National AI Data Centre, raising concerns about lateral movement.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/07/nhn-cloud-breach-via-nvidia-gpu-driver-flaw-hits-south-korean-ai-data/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/910/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#7c3aed" href="/threat-desk/section/incidents/">Incidents and breaches</a>
+<time datetime="2026-12-07T16:28:40+00:00">2026-12-07 16:28 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span><span class="chip chip-bad">NO PATCH YET</span></div>
+<h1>NHN Cloud breach via NVIDIA GPU driver flaw hits South Korean AI data centre</h1>
+<p class="standfirst">An attacker exploited an unpatched NVIDIA GPU driver vulnerability to install malware on hypervisors at South Korea&#x27;s National AI Data Centre, raising concerns about lateral movement.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/910/large.webp" srcset="/threat-desk/assets/media/910/card.webp 480w, /threat-desk/assets/media/910/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Cracked GPU core with malware spreading from the fracture" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>NHN Cloud confirmed on 5 December 2026 that an attacker breached the National AI Data Centre in Gwangju, South Korea, using an NVIDIA GPU driver vulnerability. The initial intrusion attempt occurred at approximately 05:25 local time on 29 November 2026. The company disclosed the incident in a notice on 6 December, confirming that an outside party gained unauthorised access to a cloud service and installed malicious code.</p><p>Investigators found malware on some hypervisors, the software layer that manages virtual servers on physical hardware. While the initial access was via a container environment, the presence of malware on hypervisors indicates potential lateral movement beyond the initial isolated application environment. NHN Cloud has not identified the specific driver version or CVE number involved, nor has it explained the mechanism of movement from the container to the hypervisor layer.</p><p>The company identified two external IP addresses linked to the breach: 84.32.70.155 and 66.165.226.43. As of 7 December 2026, NHN Cloud has not confirmed a personal data leak, though it noted that some customer virtual servers had communicated with external addresses. The investigation is ongoing to determine the full intrusion path and extent of damage, with no attribution to a specific threat group made.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">NVIDIA GPU driver (version unspecified); NHN Cloud National AI Data Centre hypervisors</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Check network logs for traffic to IP addresses 84.32.70.155 and 66.165.226.43.</li><li>Verify integrity and patch status of NVIDIA GPU drivers on cloud infrastructure.</li><li>Review hypervisor logs for signs of unauthorised code execution or lateral movement.</li><li>Contact NHN Cloud if traffic involving the identified IP addresses is detected.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

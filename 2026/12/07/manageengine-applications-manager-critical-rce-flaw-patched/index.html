@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ManageEngine Applications Manager critical RCE flaw patched · Threat Desk</title>
+<meta name="description" content="A critical vulnerability in ManageEngine Applications Manager allows unauthenticated remote command execution, with the vendor recommending users check their build and upgrade.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="ManageEngine Applications Manager critical RCE flaw patched">
+<meta property="og:description" content="A critical vulnerability in ManageEngine Applications Manager allows unauthenticated remote command execution, with the vendor recommending users check their build and upgrade.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/07/manageengine-applications-manager-critical-rce-flaw-patched/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/911/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-07T16:29:37+00:00">2026-12-07 16:29 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>ManageEngine Applications Manager critical RCE flaw patched</h1>
+<p class="standfirst">A critical vulnerability in ManageEngine Applications Manager allows unauthenticated remote command execution, with the vendor recommending users check their build and upgrade.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-121827" rel="noopener">CVE-2026-121827</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/911/large.webp" srcset="/threat-desk/assets/media/911/card.webp 480w, /threat-desk/assets/media/911/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-121827" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>ManageEngine has released a fix for CVE-2026-121827, a critical remote command execution flaw in Applications Manager. The vulnerability stems from a management socket that accepts network requests without verifying the sender or requiring a login. An attacker with network access to this socket can execute operating system commands with the permissions of the Applications Manager service account, potentially reading stored credentials or writing files to the server.</p><p>The National Vulnerability Database assigns the flaw a CVSS v3.1 base score of 9.8, placing it in the Critical range. ManageEngine’s advisory, dated 3 November 2026, labels the issue High. The vendor credits Joe Pravder with reporting the issue. The flaw affects the management socket specifically, meaning that restricting access to the standard web console does not mitigate the risk if the separate management socket remains reachable.</p><p>CISA has not listed the vulnerability in its Known Exploited Vulnerabilities Catalog, and the vendor advisory does not state whether the flaw has been exploited in the wild. The fix stops Applications Manager from opening the vulnerable TCP port and blocks unused request types on the separate shutdown port.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">ManageEngine Applications Manager versions 182800 and below</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Upgrade to build 182900 or later, or builds 182006 through 182009, as specified in the advisory.</li><li>Verify the installed build via the &#x27;About&#x27; section in the web client and confirm the fix is applied after restarting the service.</li><li>If the upgrade must wait, temporarily restrict network access to the affected service.</li><li>Back up the installation and verify the downloaded package against the published SHA-256 checksum before updating.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/critical-manageengine-applications-manager-flaw/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-121827" rel="noopener">Official record for CVE-2026-121827 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

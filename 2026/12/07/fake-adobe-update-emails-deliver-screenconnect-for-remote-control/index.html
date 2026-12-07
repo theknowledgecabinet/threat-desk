@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fake Adobe update emails deliver ScreenConnect for remote control · Threat Desk</title>
+<meta name="description" content="Attackers are using phishing emails and spoofed update pages to install legitimate remote support tools, granting them full control of victim systems.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Fake Adobe update emails deliver ScreenConnect for remote control">
+<meta property="og:description" content="Attackers are using phishing emails and spoofed update pages to install legitimate remote support tools, granting them full control of victim systems.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/07/fake-adobe-update-emails-deliver-screenconnect-for-remote-control/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/909/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-07T16:28:15+00:00">2026-12-07 16:28 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span></div>
+<h1>Fake Adobe update emails deliver ScreenConnect for remote control</h1>
+<p class="standfirst">Attackers are using phishing emails and spoofed update pages to install legitimate remote support tools, granting them full control of victim systems.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/909/large.webp" srcset="/threat-desk/assets/media/909/card.webp 480w, /threat-desk/assets/media/909/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Phishing envelope reveals ScreenConnect icon over a deceptive reflection" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Cofense Intelligence has identified a campaign where phishing emails, often themed around tax notices or shared documents, direct users to fake Adobe update pages. Instead of legitimate software, these pages deliver ConnectWise ScreenConnect, a remote support tool that allows attackers to view screens, control input devices, and install further malware.</p><p>The analysis notes that ScreenConnect appeared in 60% of the campaigns studied and was the sole payload in 51% of cases. Adobe was the most impersonated brand, appearing in 31% of all software update campaigns and 57% of those that impersonated a specific brand. The attack relies on social engineering rather than a software vulnerability, as the installer may carry a valid digital signature but grants access to unauthorised parties.</p><p>Cofense reported that 39% of incidents involved multiple remote access tools or credential phishing, meaning removing the initial tool may not fully remediate the breach. The firm advises that the presence of ScreenConnect alone does not indicate malicious intent; defenders must verify whether the deployment was approved and check the destination of the remote connection.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">None specified; attack targets users via social engineering</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Allow only approved remote access tools and alert on new installations.</li><li>Verify that any remote access client connects to authorised infrastructure.</li><li>Instruct employees to report unexpected update prompts and obtain software via IT channels.</li><li>Check for multiple unauthorised remote access installations during incident response.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/fake-adobe-update-emails/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
