@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenSSH development branch switches default key to ECDSA P-384 · Threat Desk</title>
+<meta name="description" content="OpenSSH developers changed the default key generation from Ed25519 to ECDSA P-384 in the development branch, a move influenced by recent NSA guidance on post-quantum cryptography.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="OpenSSH development branch switches default key to ECDSA P-384">
+<meta property="og:description" content="OpenSSH developers changed the default key generation from Ed25519 to ECDSA P-384 in the development branch, a move influenced by recent NSA guidance on post-quantum cryptography.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/07/openssh-development-branch-switches-default-key-to-ecdsa-p-384/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/863/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-07T09:03:05+00:00">2026-12-07 09:03 UTC</time><span class="sev sev-low">LOW</span></div>
+<h1>OpenSSH development branch switches default key to ECDSA P-384</h1>
+<p class="standfirst">OpenSSH developers changed the default key generation from Ed25519 to ECDSA P-384 in the development branch, a move influenced by recent NSA guidance on post-quantum cryptography.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/863/large.webp" srcset="/threat-desk/assets/media/863/card.webp 480w, /threat-desk/assets/media/863/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Quantum key shift in a cryptographic door" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>On 3 December 2026, OpenSSH developers updated the project’s development branch so that ssh-keygen creates an ECDSA key using the NIST P-384 curve when run without options. This change replaces Ed25519 as the default and raises the default ECDSA key size from 256 to 384 bits. The change has not yet shipped in a stable OpenSSH release, and Ed25519 remains available for explicit generation.</p><p>The shift follows a 1 December advisory from the NSA urging operators of U.S. National Security Systems to accelerate their move to post-quantum cryptography. Cryptographer Filippo Valsorda noted that the advisory lists EdDSA, the family including Ed25519, among algorithms not approved under the cited NSA suites, whereas P-384 remains an option under older CNSA 1.0 rules. This distinction does not indicate that Ed25519 is broken or that P-384 resists quantum attacks.</p><p>OpenSSH is also testing hybrid signatures. A separate 3 December change placed ML-DSA-44 paired with Ed25519 first in the signature preference order, while initial support for ML-DSA-87 paired with ECDSA P-384 was added on 5 December but not enabled by default. The new default key is plain ECDSA P-384, not the hybrid. Note that replacing a login key with P-384 does not clear post-quantum warnings related to key exchange, which OpenSSH 10.0 and 10.1 address separately.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">OpenSSH development branch (unreleased)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Pin the key type in scripts using ssh-keygen -t ecdsa -b 384 if P-384 is required, rather than relying on version defaults.</li><li>Test that destination servers accept the new key type before rolling out changes.</li><li>Check OpenSSH release notes before updating deployment guides, as development branch changes do not alter installed packages.</li><li>Do not rotate working Ed25519 keys solely because of this development branch commit.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/openssh-ecdsa-p-384-default-key/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

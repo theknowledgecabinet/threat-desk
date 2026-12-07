@@ -1,12 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-12-05T16:43:10+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-12-07T09:10:24+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/about/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/vulnerabilities/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/advisories/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/threats/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/incidents/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/policy/</loc></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/artex-penetration-testing-framework-spreads-despite-takedown/</loc><lastmod>2026-12-07T09:10:24+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/doordash-discloses-ai-assisted-breach-exposing-user-contact-details/</loc><lastmod>2026-12-07T09:10:13+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/court-allows-negligence-claims-against-powerschool-subcontractor/</loc><lastmod>2026-12-07T09:09:59+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/us-doj-issues-guidance-on-corporate-ai-compliance/</loc><lastmod>2026-12-07T09:09:42+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/meta-signs-compliance-letter-with-canada-s-privacy-commissioner/</loc><lastmod>2026-12-07T09:08:40+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/south-africa-regulator-orders-sassa-to-destroy-7-15m-records/</loc><lastmod>2026-12-07T09:08:10+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/ctm360-identifies-famebait-campaign-using-fake-app-store-pages-for/</loc><lastmod>2026-12-07T09:07:54+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/hkicpa-confirms-breach-exposing-110-000-member-records/</loc><lastmod>2026-12-07T09:07:39+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/greece-takes-tax-portal-offline-after-cyberattack-on-government/</loc><lastmod>2026-12-07T09:05:49+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/h4x0r-laab-claims-66-gb-breach-of-italian-fintech-mooney/</loc><lastmod>2026-12-07T09:05:32+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/south-korean-prosecution-staff-data-leaked-via-welfare-site-breach/</loc><lastmod>2026-12-07T09:05:16+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/doordash-breach-ai-tools-used-to-steal-user-contact-data/</loc><lastmod>2026-12-07T09:04:58+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/bavarian-cybercrime-prosecutors-confirm-ransomware-hit-sonnen/</loc><lastmod>2026-12-07T09:04:47+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/hong-kong-baptist-hospital-reports-unauthorised-data-access/</loc><lastmod>2026-12-07T09:04:31+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/liberty-mutual-investigates-breach-via-third-party-photo-vendor/</loc><lastmod>2026-12-07T09:03:36+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/transnet-declares-force-majeure-after-cyber-incident-disrupts-south/</loc><lastmod>2026-12-07T09:03:20+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/openssh-development-branch-switches-default-key-to-ecdsa-p-384/</loc><lastmod>2026-12-07T09:03:05+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/apache-submarine-critical-flaw-unpatched-project-retired/</loc><lastmod>2026-12-07T09:03:05+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/doordash-breach-exposes-274m-email-addresses/</loc><lastmod>2026-12-07T09:02:43+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/fbi-warns-of-ai-automated-attacks-using-artex-framework/</loc><lastmod>2026-12-07T09:02:20+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/principal-financial-group-takes-systems-offline-after-security-breach/</loc><lastmod>2026-12-07T09:02:06+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/chrome-158-update-patches-229-flaws-including-21-critical/</loc><lastmod>2026-12-05T16:43:10+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/redwire-claims-lifestance-health-data-leak/</loc><lastmod>2026-12-05T16:42:46+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/05/sophos-median-enterprise-ransom-demand-nears-2m/</loc><lastmod>2026-12-05T16:42:28+00:00</lastmod></url>
