@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft warns Windows Update access will cease in 2027 due to certificate expiry · Threat Desk</title>
+<meta name="description" content="Devices failing to install specific security updates by mid-2027 will lose the ability to connect to Windows Update servers entirely.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Microsoft warns Windows Update access will cease in 2027 due to certificate expiry">
+<meta property="og:description" content="Devices failing to install specific security updates by mid-2027 will lose the ability to connect to Windows Update servers entirely.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/08/microsoft-warns-windows-update-access-will-cease-in-2027-due-to/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/959/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#2563eb" href="/threat-desk/section/advisories/">Advisories</a>
+<time datetime="2026-12-08T17:11:31+00:00">2026-12-08 17:11 UTC</time><span class="sev sev-medium">MEDIUM</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Microsoft warns Windows Update access will cease in 2027 due to certificate expiry</h1>
+<p class="standfirst">Devices failing to install specific security updates by mid-2027 will lose the ability to connect to Windows Update servers entirely.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/959/large.webp" srcset="/threat-desk/assets/media/959/card.webp 480w, /threat-desk/assets/media/959/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fraying bridge cable over a chasm, symbolizing lost update access." decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Microsoft has issued a warning that certain Windows PCs and servers will stop receiving security patches and other updates in 2027 unless they install replacement certificates. The certificates used to verify connections to genuine Windows Update servers expire on 17 May 2027 and 19 June 2027. Once these deadlines pass, affected devices will lose access to Windows Update altogether, meaning they will no longer receive fixes through the service, although the operating system itself will continue to run.</p><p>The company is delivering the necessary replacements through monthly updates, so most devices running supported versions of Windows and kept up to date will require no extra action. This change is distinct from the 2026 Secure Boot certificate expiration; while Secure Boot verifies startup software, these certificates verify the update service connection. Windows 11 version 25H2 and later already meet the requirements, but older supported releases need specific updates.</p><p>For IT teams, the risk is highest for devices that have missed monthly patches. Microsoft recommends identifying older or unsupported devices and checking the last installed security update against each release’s deadline. Admins can download the required security update or a later one directly from the Microsoft Update Catalog and install it manually, or deploy it through standard management tools. The package contains the replacement certificates needed to reconnect to Windows Update.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Windows 10 Enterprise 2019 LTSC, Windows Server 2019, Windows Server 2016, Windows 11 version 24H2, Windows Server 2025, other supported Windows 11 releases, Windows Server 2022, supported Windows 10 releases</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Install the September 2025 security update or later on Windows 11 version 24H2 and Windows Server 2025 before the 19 June 2027 deadline.</li><li>Install the July 2026 security update or later on other supported Windows 11 releases, Windows Server 2022, and supported Windows 10 releases before the 19 June 2027 deadline.</li><li>Install the July 2026 security update or later on Windows 10 Enterprise 2019 LTSC, Windows Server 2019, and Windows Server 2016 before the 17 May 2027 deadline.</li><li>Check Update history to confirm pending updates have been installed.</li><li>Identify devices that have missed monthly patches and manually install the required security update from the Microsoft Update Catalog.</li><li>Plan upgrades for unsupported devices rather than relying on certificate updates to restore full support.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/windows-pcs-lose-security-updates-in-2027/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

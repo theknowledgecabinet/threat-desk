@@ -1,12 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-12-08T09:12:46+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-12-08T17:16:52+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/about/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/vulnerabilities/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/advisories/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/threats/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/incidents/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/policy/</loc></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/openai-and-anthropic-identify-encryption-weaknesses-prompting-nsa/</loc><lastmod>2026-12-08T17:16:52+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/zizmor-open-source-static-analysis-for-github-actions-security/</loc><lastmod>2026-12-08T17:15:54+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/synology-patches-eight-flaws-in-central-management-system/</loc><lastmod>2026-12-08T17:15:45+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/police-shut-down-seva-crypto-laundering-service-freeze-270m/</loc><lastmod>2026-12-08T17:13:54+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/hsbc-cio-orders-pause-on-non-mandatory-tech-changes-to-boost-cyber/</loc><lastmod>2026-12-08T17:13:34+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/gta-vi-launch-fuels-wave-of-fake-cloud-gaming-and-installer-scams/</loc><lastmod>2026-12-08T17:13:08+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/weekly-recap-exchange-0-day-iphone-exploit-kits-and-ai-attacks/</loc><lastmod>2026-12-08T17:11:57+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/microsoft-warns-windows-update-access-will-cease-in-2027-due-to/</loc><lastmod>2026-12-08T17:11:31+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/ai-assisted-intruder-breaches-apereo-cas-servers-steals-mfa-secrets/</loc><lastmod>2026-12-08T17:11:08+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/fake-github-repos-use-clickfix-to-spread-infostealers/</loc><lastmod>2026-12-08T17:09:20+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/g-skill-website-compromised-to-serve-windows-malware/</loc><lastmod>2026-12-08T09:12:46+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/kubio-ai-page-builder-exploited-to-create-hidden-wordpress-admin/</loc><lastmod>2026-12-08T09:12:06+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/poc-released-for-critical-active-directory-privilege-escalation-flaw/</loc><lastmod>2026-12-08T09:12:05+00:00</lastmod></url>

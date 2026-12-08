@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fake GitHub repos use ClickFix to spread infostealers · Threat Desk</title>
+<meta name="description" content="Threat actors flooded GitHub with hundreds of fake repositories impersonating popular Windows apps, using inflated star counts to lure users into executing malicious PowerShell commands.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Fake GitHub repos use ClickFix to spread infostealers">
+<meta property="og:description" content="Threat actors flooded GitHub with hundreds of fake repositories impersonating popular Windows apps, using inflated star counts to lure users into executing malicious PowerShell commands.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/08/fake-github-repos-use-clickfix-to-spread-infostealers/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/957/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-08T17:09:20+00:00">2026-12-08 17:09 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span></div>
+<h1>Fake GitHub repos use ClickFix to spread infostealers</h1>
+<p class="standfirst">Threat actors flooded GitHub with hundreds of fake repositories impersonating popular Windows apps, using inflated star counts to lure users into executing malicious PowerShell commands.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/957/large.webp" srcset="/threat-desk/assets/media/957/card.webp 480w, /threat-desk/assets/media/957/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="A maze of fake GitHub repos lures people with hooks in the walls." decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Security researcher MAT Armel identified a campaign that began on 22 November 2026, when 214 GitHub accounts were created within 39 minutes. Two days later, these accounts published 215 repositories impersonating products such as Rancher Desktop, Slack Enterprise, and Avid Media Composer. The repositories contained no software code, only README files directing users to fraudulent download pages hosted on GitHub Pages.</p><p>BleepingComputer analysed two listings impersonating ASUS Armoury Crate and OpenVPN Connect, finding they delivered an executable named cmmd.exe. The malware, detected as an information stealer, contacted a command-and-control server hosting a panel named “Nox.” The campaign used ClickFix techniques, instructing victims to run PowerShell commands that downloaded and executed the payload. The actors also employed user-agent filtering to hide the malicious script from researchers, returning a benign script to web browsers while serving the malware to PowerShell.</p><p>GitHub removed 213 of the initial repositories by 28 November 2026, but the campaign continued with 267 new repositories appearing on the same date and 460 more between 2 and 4 December 2026. Armel noted that the star counts were artificially inflated, with dozens of unrelated listings gaining similar stars on the same days, a pattern visible on the Upstar ranking site before the repositories were taken down.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Windows 10/11 users; repositories impersonating ChatGPT, Zoom, WhatsApp Business, Adobe Premiere Pro, AutoCAD, GitHub Desktop, Docker Desktop, VMware Workstation, Epic Games Launcher, Bitdefender, Avast, Kaspersky, Proton VPN, Bitwarden, LastPass, ASUS Armoury Crate, OpenVPN Connect, Rancher Desktop, Slack Enterprise, Webroot, Avid Media Composer</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Verify software by checking if the publisher’s official website links to the specific GitHub repository.</li><li>If a command was executed from a fake installer page, run a full malware scan and reset passwords from a clean device.</li><li>Revoke active sign-in sessions to invalidate existing logins.</li><li>Avoid running commands pasted from web pages; download software only from official publisher sites.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/fake-windows-apps/" rel="noopener">Cyber Security News</a></li><li><a href="https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/" rel="noopener">BleepingComputer</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

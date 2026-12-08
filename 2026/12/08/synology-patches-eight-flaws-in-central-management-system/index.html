@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synology patches eight flaws in Central Management System · Threat Desk</title>
+<meta name="description" content="Synology has released fixes for eight vulnerabilities in its Central Management System package, including four critical SQL injection flaws that allow remote attackers to read or write files on NAS devices.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Synology patches eight flaws in Central Management System">
+<meta property="og:description" content="Synology has released fixes for eight vulnerabilities in its Central Management System package, including four critical SQL injection flaws that allow remote attackers to read or write files on NAS devices.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/08/synology-patches-eight-flaws-in-central-management-system/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/964/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-08T17:15:45+00:00">2026-12-08 17:15 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Synology patches eight flaws in Central Management System</h1>
+<p class="standfirst">Synology has released fixes for eight vulnerabilities in its Central Management System package, including four critical SQL injection flaws that allow remote attackers to read or write files on NAS devices.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-18919" rel="noopener">CVE-2026-18919</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-19214" rel="noopener">CVE-2026-19214</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-19215" rel="noopener">CVE-2026-19215</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-19216" rel="noopener">CVE-2026-19216</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-13660" rel="noopener">CVE-2026-13660</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-16549" rel="noopener">CVE-2026-16549</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-19689" rel="noopener">CVE-2026-19689</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-19690" rel="noopener">CVE-2026-19690</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/964/large.webp" srcset="/threat-desk/assets/media/964/card.webp 480w, /threat-desk/assets/media/964/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-13660, CVE-2026-16549, CVE-2026-18919" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Synology disclosed eight vulnerabilities in the Central Management System (CMS) package for its network-attached storage (NAS) devices in an advisory dated 3 December 2026. The flaws, which affect the CMS add-on rather than the base DiskStation Manager (DSM) operating system, could allow remote attackers to read or modify files and disrupt service. Five of the eight issues score in the critical range under the Common Vulnerability Scoring System (CVSS), although Synology labels the overall advisory as “Important.”</p><p>Four SQL injection flaws—CVE-2026-18919, CVE-2026-19214, CVE-2026-19215, and CVE-2026-19216—each carry a CVSS score of 9.9. According to the National Vulnerability Database, these vulnerabilities allow remote authenticated users with low-privilege accounts to read or write arbitrary files and conduct denial-of-service attacks. Two additional flaws, CVE-2026-13660 (CVSS 9.6) and CVE-2026-16549 (CVSS 8.8), stem from missing authorisation checks that permit unauthorized file operations and service disruption for signed-in users.</p><p>CVE-2026-19690, scored 8.2, is notable because it requires no login. This incorrect permission check allows an attacker who can reach the vulnerable service over the network to read files of their choosing, though write capabilities are limited. The final flaw, CVE-2026-19689 (CVSS 8.7), is a path traversal bug requiring an administrator account that allows file writes and service disruption. Synology’s advisory reports no attacks using these flaws, and CISA does not list them as known exploited.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Synology Central Management System (CMS) package for DSM 7.4, 7.3, 7.2, 7.1, and 6.2 prior to fixed versions 3.2.1-1259, 3.1.2-1025, and 2.1.5-0744 respectively.</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Update the Central Management System package to version 3.2.1-1259 or later for DSM 7.4, 7.3, and 7.2.</li><li>Update to version 3.1.2-1025 or later for DSM 7.1, or 2.1.5-0744 or later for DSM 6.2.</li><li>Prioritise patching CMS hosts that are reachable from the internet.</li><li>Verify the installed package version in DSM’s Package Center after updating.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/critical-synology-nas-flaws/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-13660" rel="noopener">Official record for CVE-2026-13660 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-16549" rel="noopener">Official record for CVE-2026-16549 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-18919" rel="noopener">Official record for CVE-2026-18919 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-19214" rel="noopener">Official record for CVE-2026-19214 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
