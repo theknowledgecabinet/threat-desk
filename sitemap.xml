@@ -1,12 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-12-07T16:32:26+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-12-08T09:12:46+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/about/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/vulnerabilities/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/advisories/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/threats/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/incidents/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/policy/</loc></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/g-skill-website-compromised-to-serve-windows-malware/</loc><lastmod>2026-12-08T09:12:46+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/kubio-ai-page-builder-exploited-to-create-hidden-wordpress-admin/</loc><lastmod>2026-12-08T09:12:06+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/poc-released-for-critical-active-directory-privilege-escalation-flaw/</loc><lastmod>2026-12-08T09:12:05+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/teamviewer-patches-critical-rce-chain-in-remote-access-clients/</loc><lastmod>2026-12-08T09:11:15+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/snowsoul-ransomware-destroys-originals-before-verifying-encrypted/</loc><lastmod>2026-12-08T09:09:23+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/94-of-enterprises-still-have-vendors-exposed-to-php2shell/</loc><lastmod>2026-12-08T09:09:02+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/microsoft-exchange-se-zero-day-exploited-to-hijack-owa-sessions/</loc><lastmod>2026-12-08T09:07:03+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/redwire-group-targets-us-healthcare-sector/</loc><lastmod>2026-12-08T09:06:00+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/hashicorp-github-breach-likely-stole-release-signing-keys/</loc><lastmod>2026-12-08T09:04:41+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/fbi-automate-containment-to-counter-machine-speed-artex-attacks/</loc><lastmod>2026-12-08T09:04:14+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/cisa-adds-critical-azure-api-management-flaw-to-kev-catalogue/</loc><lastmod>2026-12-08T09:02:58+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/aarp-takes-systems-offline-over-ai-related-security-concerns/</loc><lastmod>2026-12-08T09:02:43+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/emperador-claims-nestl-breach-demands-80m-ransom/</loc><lastmod>2026-12-08T09:02:28+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/fortra-revokes-all-cobalt-strike-licence-keys-after-cyberattack/</loc><lastmod>2026-12-08T09:02:07+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/jetbrains-teamcity-flaw-exploitation-attempts-observed-one-day-after/</loc><lastmod>2026-12-08T09:02:07+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/teamviewer-patches-critical-cvss-10-0-remote-code-execution-flaw/</loc><lastmod>2026-12-08T09:02:07+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/unhcr-breach-exposes-data-of-660-000-people/</loc><lastmod>2026-12-08T09:01:35+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/08/cisa-adds-exchange-zero-day-to-kev-as-attacks-hit-owa/</loc><lastmod>2026-12-08T09:01:35+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/us-agencies-urge-rapid-shift-to-post-quantum-encryption/</loc><lastmod>2026-12-07T16:32:26+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/doj-prepares-revised-policy-on-arresting-journalists/</loc><lastmod>2026-12-07T16:31:57+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/07/gl-inet-admits-reverse-shells-on-customer-routers-during-breach/</loc><lastmod>2026-12-07T16:31:33+00:00</lastmod></url>

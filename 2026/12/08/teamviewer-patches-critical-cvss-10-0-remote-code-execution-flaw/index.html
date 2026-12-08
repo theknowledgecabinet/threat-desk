@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TeamViewer patches critical CVSS 10.0 remote code execution flaw · Threat Desk</title>
+<meta name="description" content="TeamViewer has released urgent updates for a critical vulnerability chain (CVE-2026-125690) that allows unauthenticated remote code execution on clients used with Remote, Tensor, and ONE.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="TeamViewer patches critical CVSS 10.0 remote code execution flaw">
+<meta property="og:description" content="TeamViewer has released urgent updates for a critical vulnerability chain (CVE-2026-125690) that allows unauthenticated remote code execution on clients used with Remote, Tensor, and ONE.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/08/teamviewer-patches-critical-cvss-10-0-remote-code-execution-flaw/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/934/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-08T09:02:07+00:00">2026-12-08 09:02 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>TeamViewer patches critical CVSS 10.0 remote code execution flaw</h1>
+<p class="standfirst">TeamViewer has released urgent updates for a critical vulnerability chain (CVE-2026-125690) that allows unauthenticated remote code execution on clients used with Remote, Tensor, and ONE.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-125690" rel="noopener">CVE-2026-125690</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/934/large.webp" srcset="/threat-desk/assets/media/934/card.webp 480w, /threat-desk/assets/media/934/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-125690" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>TeamViewer released security updates on 7 December 2026 to address a critical vulnerability chain tracked as CVE-2026-125690. The National Vulnerability Database lists the CVSS 3.1 base score as 10.0, the maximum severity rating. According to the advisory, successful exploitation allows an unauthenticated attacker to execute code on affected devices over a network without requiring user interaction or a valid account.</p><p>The company stated it had no indication of active exploitation at the time of publication and is withholding specific technical details, including the components involved and the permissions of the attacker’s code, to allow customers time to patch. CISA has not listed the vulnerability in its Known Exploited Vulnerabilities Catalog.</p><p>As a temporary mitigation, TeamViewer modified server behaviour so that unpatched devices accept connections only from partners that have successfully connected previously. This means a technician attempting a first-time connection to an unpatched device will be blocked until the client is updated. TeamViewer advises that a successful connection from a known partner does not confirm the device is patched.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">TeamViewer Remote, Tensor, and ONE clients. Fixed versions: 15.84.7 (Windows, Linux, macOS Full Client, Host, QuickSupport, Portable, Windows ARM); 15.84.325 (Android QuickSupport); 15.84.419 (iOS QuickSupport); 15.84.326 (Android Host); 15.84.322 (Android Assist AR Pilot); 15.84.425 (iOS Assist AR Pilot); 15.84.317 (Android Smartglasses); 15.84.316 (Android SDK via Maven); 15.64.12 (Windows 7/8 15.64 branch); 14.7.48883 (14.7 branch); 13.2.36233 (Windows 13.2); 13.2.154025 (Linux 13.2); 13.2.154024 (macOS 13.2). DEX, Frontline, and Engage are not affected.</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Update all affected TeamViewer clients to the specified fixed versions immediately.</li><li>Verify installed build numbers on all devices, including unattended Host installations, rather than relying on remote session functionality.</li><li>If immediate patching is not possible, stop the TeamViewer application and its services until the update is applied.</li><li>Enable automatic updates to ensure future security patches are installed promptly.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/teamviewer-remote-code-execution/" rel="noopener">Cyber Security News</a></li><li><a href="https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html" rel="noopener">The Hacker News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125690" rel="noopener">Official record for CVE-2026-125690 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
