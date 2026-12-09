@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft patches Windows BitLocker heap overflow flaw · Threat Desk</title>
+<meta name="description" content="Microsoft has released updates to fix a high-severity vulnerability in Windows BitLocker that allows remote code execution, though no active exploitation has been observed.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Microsoft patches Windows BitLocker heap overflow flaw">
+<meta property="og:description" content="Microsoft has released updates to fix a high-severity vulnerability in Windows BitLocker that allows remote code execution, though no active exploitation has been observed.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/09/microsoft-patches-windows-bitlocker-heap-overflow-flaw/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1078/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-09T17:36:36+00:00">2026-12-09 17:36 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Microsoft patches Windows BitLocker heap overflow flaw</h1>
+<p class="standfirst">Microsoft has released updates to fix a high-severity vulnerability in Windows BitLocker that allows remote code execution, though no active exploitation has been observed.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-124157" rel="noopener">CVE-2026-124157</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/1078/large.webp" srcset="/threat-desk/assets/media/1078/card.webp 480w, /threat-desk/assets/media/1078/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-124157" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Microsoft released security updates on 8 December 2026 to address CVE-2026-124157, a heap-based buffer overflow in Windows BitLocker. The flaw, classified as CWE-122, allows an unauthorised attacker to execute code over a network. Microsoft rated the vulnerability as Important and assessed the likelihood of exploitation as “Less Likely”, noting that it had not seen any attacks using the flaw at the time of the advisory.</p><p>The attack vector requires user interaction; specifically, an attacker must convince a user to connect to a server they control. The code execution occurs on the system making the connection when it processes the server’s response. This differs from flaws that can be triggered simply by reaching an exposed machine over the internet. The official CVE record assigns a CVSS 3.1 base score of 8.8.</p><p>The vulnerability was reported by researchers GraVity0 and 6ucy. It affects multiple versions of Windows 10, Windows 11, and Windows Server. The fix is available via the December 2026 Patch Tuesday rollout, with specific Knowledge Base (KB) articles designated for different releases and deployment tracks.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Windows 11 (24H2, 25H2, 26H1, 26H2), Windows 10 (21H2, 22H2, 1809, 1607), Windows Server (2016, 2019, 2022, 2025, including Server Core)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Apply the December 2026 security updates via Windows Update or manual deployment.</li><li>Match each device’s Windows release to the correct KB article, distinguishing between standard and hotpatch tracks.</li><li>Verify the installed build number after deployment to confirm the patch is applied.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/windows-bitlocker-security-flaw/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-124157" rel="noopener">Official record for CVE-2026-124157 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

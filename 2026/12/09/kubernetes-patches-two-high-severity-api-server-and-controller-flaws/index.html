@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes patches two high-severity API server and controller flaws · Threat Desk</title>
+<meta name="description" content="Two vulnerabilities in Kubernetes control plane components allow authenticated attackers to execute code or steal service account tokens, with fixes available in recent patch releases.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Kubernetes patches two high-severity API server and controller flaws">
+<meta property="og:description" content="Two vulnerabilities in Kubernetes control plane components allow authenticated attackers to execute code or steal service account tokens, with fixes available in recent patch releases.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/09/kubernetes-patches-two-high-severity-api-server-and-controller-flaws/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1079/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-09T17:36:36+00:00">2026-12-09 17:36 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Kubernetes patches two high-severity API server and controller flaws</h1>
+<p class="standfirst">Two vulnerabilities in Kubernetes control plane components allow authenticated attackers to execute code or steal service account tokens, with fixes available in recent patch releases.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-124275" rel="noopener">CVE-2026-124275</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-126533" rel="noopener">CVE-2026-126533</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/1079/large.webp" srcset="/threat-desk/assets/media/1079/card.webp 480w, /threat-desk/assets/media/1079/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-124275, CVE-2026-126533" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Kubernetes disclosed two high-severity vulnerabilities on 8 December 2026, affecting the kube-apiserver and kube-controller-manager components. The Kubernetes Security Response Committee credited OpenAI with identifying both flaws and thanked Chris Ayoub for reporting them. Neither advisory reports exploitation in the wild, but the vulnerabilities carry significant risk for cluster integrity.</p><p>CVE-2026-124275, rated CVSS 8.0, is a data race in kube-apiserver that can lead to code execution under specific conditions depending on the build and processor architecture. Exploitation requires permission to create or update CustomResourceDefinitions (CRDs) and read the associated custom resources. While a crash is possible, Kubernetes notes there is no reliable sign of exploitation, though a lack of crashes does not rule out an attack.</p><p>CVE-2026-126533, rated CVSS 8.8, affects kube-controller-manager and involves a flaw in the garbage collector’s ownership link checks. This can expose the service account token, allowing an authenticated attacker with the ability to create resources and control a Service, Pod, or Node to read Secrets or modify and delete resources across namespaces. Common kubeadm setups are affected because controllers use their own service account tokens.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Kubernetes 1.37.0 through 1.37.3, 1.36.0 through 1.36.7, and affected older releases through 1.35.11. Go client-go versions 0.37.4, 0.36.8, and 0.35.12 are also relevant for updates.</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Upgrade to Kubernetes 1.37.4, 1.36.8, or 1.35.12 to apply the fixes.</li><li>Review permissions for who can modify CustomResourceDefinitions and check audit logs for unexpected changes to display columns.</li><li>Inspect API audit logs for proxy requests from the garbage collector or requests from that identity originating outside known controller-manager hosts.</li><li>If patching is delayed, implement temporary admission policies to block risky CRD updates and reject invalid owner names, testing in audit mode first.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/two-kubernetes-vulnerabilities/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

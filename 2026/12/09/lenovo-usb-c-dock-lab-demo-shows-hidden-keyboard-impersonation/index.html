@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lenovo USB-C dock lab demo shows hidden keyboard impersonation · Threat Desk</title>
+<meta name="description" content="Researchers demonstrated that a Lenovo docking station can pose as a USB keyboard to send keystrokes to multiple laptops, highlighting risks in shared office hardware.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Lenovo USB-C dock lab demo shows hidden keyboard impersonation">
+<meta property="og:description" content="Researchers demonstrated that a Lenovo docking station can pose as a USB keyboard to send keystrokes to multiple laptops, highlighting risks in shared office hardware.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/09/lenovo-usb-c-dock-lab-demo-shows-hidden-keyboard-impersonation/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1081/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-09T17:36:36+00:00">2026-12-09 17:36 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">NO PATCH YET</span></div>
+<h1>Lenovo USB-C dock lab demo shows hidden keyboard impersonation</h1>
+<p class="standfirst">Researchers demonstrated that a Lenovo docking station can pose as a USB keyboard to send keystrokes to multiple laptops, highlighting risks in shared office hardware.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/1081/large.webp" srcset="/threat-desk/assets/media/1081/card.webp 480w, /threat-desk/assets/media/1081/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="" decoding="async"><figcaption></figcaption></figure>
+<div class="body"><p>InfoGuard Labs researcher Marc Bollhalder demonstrated that the Lenovo ThinkPad Hybrid USB-C with USB-A Dock can pose as a keyboard and transmit preset keystrokes to successive laptops without a physical keyboard connection. The behaviour persists as long as the dock remains powered, even if the connected laptop is unplugged and replaced.</p><p>The demonstration relied on weaknesses in the dock’s factory maintenance features, allowing code execution in the Infineon CY7C65210 USB-to-serial bridge’s temporary memory. Bollhalder noted that version 1.0.42 of Lenovo’s firmware updater carried firmware lacking digital signatures and encryption, while the bridge only verified integrity via a checksum rather than a trusted source signature.</p><p>Lenovo notified Infineon on 11 September 2026, but the report states no confirmed fix was identified before InfoGuard published its findings in December 2026. The DisplayLink graphics adapter firmware remained signed and encrypted, and the demonstration did not involve replacing the bridge’s stored firmware.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Lenovo ThinkPad Hybrid USB-C with USB-A Dock; Lenovo firmware updater version 1.0.42</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Include shared docking stations in hardware inventories and incident reviews.</li><li>Remove suspect docks from service and identify all laptops previously connected to them.</li><li>Test device control policies to flag unexpected keyboard devices without blocking approved peripherals.</li><li>Cut power to shared docks to clear volatile memory, noting this does not repair altered stored firmware.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/lenovo-usb-c-docking-stations-as-hidden-keyboards/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

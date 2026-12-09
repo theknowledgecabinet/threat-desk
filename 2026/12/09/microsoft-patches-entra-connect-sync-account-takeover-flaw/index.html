@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft patches Entra Connect Sync account takeover flaw · Threat Desk</title>
+<meta name="description" content="Microsoft released a fix for CVE-2026-20961, an authorisation failure in Entra Connect Sync that allows authenticated attackers with local directory rights to take over privileged cloud accounts.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Microsoft patches Entra Connect Sync account takeover flaw">
+<meta property="og:description" content="Microsoft released a fix for CVE-2026-20961, an authorisation failure in Entra Connect Sync that allows authenticated attackers with local directory rights to take over privileged cloud accounts.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/09/microsoft-patches-entra-connect-sync-account-takeover-flaw/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1080/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-09T17:36:36+00:00">2026-12-09 17:36 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Microsoft patches Entra Connect Sync account takeover flaw</h1>
+<p class="standfirst">Microsoft released a fix for CVE-2026-20961, an authorisation failure in Entra Connect Sync that allows authenticated attackers with local directory rights to take over privileged cloud accounts.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-20961" rel="noopener">CVE-2026-20961</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/1080/large.webp" srcset="/threat-desk/assets/media/1080/card.webp 480w, /threat-desk/assets/media/1080/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-20961" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Microsoft released a security update on 8 December 2026 to address CVE-2026-20961, a flaw in Microsoft Entra Connect Sync. The vulnerability is an authorisation failure in the &#x27;hard matching&#x27; process, which links on-premises Active Directory records to Microsoft Entra ID accounts. An attacker with sufficient permissions in the local directory could exploit this to link an account they control to a privileged cloud account, thereby taking over that identity and gaining administrative access within the organisation&#x27;s Entra tenant.</p><p>The flaw is rated Important with a CVSS 3.1 base score of 7.2. Microsoft stated that exploitation is &#x27;Less Likely&#x27; and listed no known exploitation at the time of publication. The attack requires network access and authenticated credentials with significant local directory permissions; it does not allow an unauthenticated outsider to gain an initial foothold.</p><p>The December 2026 Patch Tuesday update blocks hard matching when the target cloud account has an assigned Microsoft Entra role, is eligible to activate one, or is already linked to an on-premises directory record. Microsoft advises administrators to monitor for &#x27;InvalidHardMatch&#x27; errors, noting that while a blocked match is not proof of an attack, unexpected matches involving privileged accounts warrant investigation before restoring the link.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Microsoft Entra Connect Sync</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Apply the December 2026 Patch Tuesday update to Microsoft Entra Connect Sync.</li><li>Monitor Entra Connect and Cloud Sync logs for &#x27;InvalidHardMatch&#x27; errors.</li><li>Investigate unexpected hard match attempts involving privileged accounts before restoring links.</li><li>Review permissions for local directory account management to limit potential account takeover paths.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/syncjacking-entra-connect-0-day/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-20961" rel="noopener">Official record for CVE-2026-20961 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
