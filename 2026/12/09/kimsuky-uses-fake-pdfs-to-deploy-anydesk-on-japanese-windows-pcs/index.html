@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kimsuky uses fake PDFs to deploy AnyDesk on Japanese Windows PCs · Threat Desk</title>
+<meta name="description" content="JPCERT/CC reports Kimsuky targeted Japanese organisations in October 2026 with phishing emails containing Windows shortcuts disguised as PDFs, leading to remote control via AnyDesk.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Kimsuky uses fake PDFs to deploy AnyDesk on Japanese Windows PCs">
+<meta property="og:description" content="JPCERT/CC reports Kimsuky targeted Japanese organisations in October 2026 with phishing emails containing Windows shortcuts disguised as PDFs, leading to remote control via AnyDesk.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/09/kimsuky-uses-fake-pdfs-to-deploy-anydesk-on-japanese-windows-pcs/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1008/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-09T09:23:46+00:00">2026-12-09 09:23 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span></div>
+<h1>Kimsuky uses fake PDFs to deploy AnyDesk on Japanese Windows PCs</h1>
+<p class="standfirst">JPCERT/CC reports Kimsuky targeted Japanese organisations in October 2026 with phishing emails containing Windows shortcuts disguised as PDFs, leading to remote control via AnyDesk.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/1008/large.webp" srcset="/threat-desk/assets/media/1008/card.webp 480w, /threat-desk/assets/media/1008/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fake PDF shortcut with hidden hook" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>JPCERT/CC analyst Koya Ozaki documented a campaign in which Kimsuky actors sent phishing emails to organisations in Japan in October 2026. The emails contained links to compressed archives on cloud storage services; inside, a Windows shortcut (.lnk) file was disguised with a PDF icon. One archive name referenced Japan’s reaction to a US–China summit to provide plausible context for the download.</p><p>When recipients opened the shortcut, a Visual Basic script executed, downloading a batch file that opened a decoy PDF while establishing persistence in the Windows Startup folder. The script periodically fetched updated batch files, allowing attackers to advance the infection without further user interaction. In later stages, a scheduled task launched PowerShell to install AnyDesk, granting the attackers remote control. JPCERT/CC noted this was an abuse of legitimate software, not a vulnerability in AnyDesk itself.</p><p>The campaign aligns with earlier research by ENKI documenting Kimsuky’s use of AnyDesk and Chrome Remote Desktop against South Korean and Japanese targets. Defenders should note that the presence of AnyDesk alone is not proof of compromise, but an unapproved copy appearing alongside new scheduled tasks and scripts tied to suspicious downloads is a strong indicator of intrusion.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Windows PCs</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Check file extensions (.lnk) rather than icons before opening files from unexpected archives.</li><li>Verify suspicious requests with senders via known contact methods, not by replying to the email.</li><li>Investigate hosts for unauthorized scheduled tasks, Startup folder entries, and unapproved remote access tools.</li><li>Block the listed IoCs (IPs and GitHub/GitLab repositories) in threat intelligence platforms.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/kimsuky-hackers-use-fake-pdf-files/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

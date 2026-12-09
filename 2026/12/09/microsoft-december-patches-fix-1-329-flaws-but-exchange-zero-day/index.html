@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft December patches fix 1,329 flaws, but Exchange zero-day remains unpatched · Threat Desk</title>
+<meta name="description" content="Microsoft released updates for over 1,300 vulnerabilities in December 2026, yet the actively exploited Exchange Server zero-day CVE-2026-145693 remains unfixed, requiring organisations to maintain existing mitigations.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Microsoft December patches fix 1,329 flaws, but Exchange zero-day remains unpatched">
+<meta property="og:description" content="Microsoft released updates for over 1,300 vulnerabilities in December 2026, yet the actively exploited Exchange Server zero-day CVE-2026-145693 remains unfixed, requiring organisations to maintain existing mitigations.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/09/microsoft-december-patches-fix-1-329-flaws-but-exchange-zero-day/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1001/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-09T09:18:59+00:00">2026-12-09 09:18 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span><span class="chip chip-warn">MITIGATION ONLY</span></div>
+<h1>Microsoft December patches fix 1,329 flaws, but Exchange zero-day remains unpatched</h1>
+<p class="standfirst">Microsoft released updates for over 1,300 vulnerabilities in December 2026, yet the actively exploited Exchange Server zero-day CVE-2026-145693 remains unfixed, requiring organisations to maintain existing mitigations.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-135312" rel="noopener">CVE-2026-135312</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-20961" rel="noopener">CVE-2026-20961</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-145693" rel="noopener">CVE-2026-145693</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-139934" rel="noopener">CVE-2026-139934</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/1001/large.webp" srcset="/threat-desk/assets/media/1001/card.webp 480w, /threat-desk/assets/media/1001/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="A dam with a small crack leaking water." decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Microsoft’s December 2026 Patch Tuesday updates address 1,329 vulnerabilities across its product portfolio, with 811 affecting Windows and 220 affecting Office. The release also includes fixes for SQL Server, Developer Tools, SharePoint Server, Azure, Defender, .NET, 365 Apps for Enterprise, Visual Studio, and PowerShell. According to SecurityWeek, none of the vulnerabilities resolved in this specific update appear to have been exploited in the wild.</p><p>Two flaws were publicly disclosed prior to the patch release: CVE-2026-135312, a Windows Narrator vulnerability allowing an unauthenticated attacker with physical access to bypass sign-in restrictions, and CVE-2026-20961, an Entra Connect flaw enabling privilege escalation. Microsoft assigned an &#x27;exploitation less likely&#x27; assessment to both issues.</p><p>The update follows the recent exploitation of an Exchange Server zero-day (CVE-2026-145693) and an Azure API Management vulnerability (CVE-2026-139934). While the Azure flaw was patched in mid-November after being used to target organisations including Norwegian energy firms, the Exchange zero-day was not fixed in the December release. Microsoft highlighted the exploitation of both vulnerabilities in its December release notes but did not update the initial advisories with new information.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Windows, Office, SQL Server, Developer Tools, SharePoint Server, Exchange Server, Azure, Defender, .NET, 365 Apps for Enterprise, Visual Studio, PowerShell</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Apply the December 2026 security updates to address the 1,329 fixed vulnerabilities.</li><li>Keep Microsoft’s mitigation in place for the Exchange Server zero-day CVE-2026-145693 until a patch is available.</li><li>Monitor for the release of a patch for CVE-2026-145693, as it is currently unpatched.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/" rel="noopener">SecurityWeek</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

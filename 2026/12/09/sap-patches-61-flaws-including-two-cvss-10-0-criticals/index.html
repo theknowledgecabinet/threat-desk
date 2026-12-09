@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAP patches 61 flaws, including two CVSS 10.0 criticals · Threat Desk</title>
+<meta name="description" content="SAP released 38 security notes on Tuesday, December 2026, resolving 61 vulnerabilities, including two critical flaws with a CVSS score of 10.0 in Commerce Cloud and BTP Kyma Runtime.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="SAP patches 61 flaws, including two CVSS 10.0 criticals">
+<meta property="og:description" content="SAP released 38 security notes on Tuesday, December 2026, resolving 61 vulnerabilities, including two critical flaws with a CVSS score of 10.0 in Commerce Cloud and BTP Kyma Runtime.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/09/sap-patches-61-flaws-including-two-cvss-10-0-criticals/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1007/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-09T09:23:24+00:00">2026-12-09 09:23 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>SAP patches 61 flaws, including two CVSS 10.0 criticals</h1>
+<p class="standfirst">SAP released 38 security notes on Tuesday, December 2026, resolving 61 vulnerabilities, including two critical flaws with a CVSS score of 10.0 in Commerce Cloud and BTP Kyma Runtime.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-120171" rel="noopener">CVE-2026-120171</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-120164" rel="noopener">CVE-2026-120164</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-109795" rel="noopener">CVE-2026-109795</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-40477" rel="noopener">CVE-2026-40477</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-40478" rel="noopener">CVE-2026-40478</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-41901" rel="noopener">CVE-2026-41901</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-120166" rel="noopener">CVE-2026-120166</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-120172" rel="noopener">CVE-2026-120172</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-91403" rel="noopener">CVE-2026-91403</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-120161" rel="noopener">CVE-2026-120161</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-44756" rel="noopener">CVE-2026-44756</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/1007/large.webp" srcset="/threat-desk/assets/media/1007/card.webp 480w, /threat-desk/assets/media/1007/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Control room with flickering monitors and malfunctioning equipment" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>SAP announced the release of 38 new and updated security notes and advisories on Tuesday, December 2026, resolving 61 vulnerabilities across its product portfolio. Eight of these notes address critical-severity vulnerabilities, two of which carry a CVSS score of 10.0. The first, CVE-2026-120171, is a missing authorisation check in SAP Commerce Cloud (yForms) that can be exploited without authentication if specific modules are enabled and the component is externally accessible. The second, CVE-2026-120164, is an authorisation bypass in SAP BTP Kyma Runtime (API Gateway) where overlapping permissive and restrictive API rules allow unauthenticated access to protected routes, enabling attackers to read and modify backend data.</p><p>Other high-severity patches include a server-side template injection flaw (CVE-2026-40477, CVSS 9.8) in the third-party SEEBURGER Business Integration Suite integrated with SAP Global Trade Services, which allows unauthenticated remote code execution. SAP also patched a code injection vulnerability (CVE-2026-120166, CVSS 9.6) in the Cloud SDK for JavaScript OpenAPI Generator, triggered by specially crafted OpenAPI specifications, and a memory corruption bug (CVE-2026-120172, CVSS 9.1) in HANA that could expose network receive buffer contents. Additionally, a critical improper certificate validation defect (CVE-2026-91403, CVSS 9.1) in Commerce Cloud was fixed, affecting instances predating 29 October 2026.</p><p>SAP made no mention of any of these vulnerabilities being exploited in the wild. The remaining security notes resolve high-severity issues in NetWeaver, Commerce Cloud, and other products, as well as medium-severity bugs in Cloud Connector, Business One, and HCM. Security firm Onapsis noted that the critical memory corruption issue in Web Dispatcher (CVE-2026-120161, CVSS 9.0) is similar to a previously patched flaw but requires a specific undocumented parameter to be set to `TRUE` for exploitation.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">SAP Commerce Cloud (yForms), SAP BTP Kyma Runtime (API Gateway), S4CRM, SEEBURGER Business Integration Suite, SAP Global Trade Services, SAP Cloud SDK for JavaScript OpenAPI Generator, HANA (network protocol handler), Commerce Cloud, Web Dispatcher (Extended Passport (EPP) Processing), NetWeaver, IQ, SQL Anywhere, HANA/HANA Cloud, Gateway, Cloud Connector, Business One, Manufacturing Integration and Intelligence, Human Capital Management (HCM), Cloud SDK OData Generator, Document Management System, BusinessObjects</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Apply the 38 new and updated security notes and advisories released by SAP on Tuesday, December 2026.</li><li>For Commerce Cloud instances predating 29 October 2026, build and deploy a new application version to consume patched services and check ad-hoc configurations.</li><li>Review external accessibility of SAP Commerce Cloud (yForms) and SAP BTP Kyma Runtime (API Gateway) components to mitigate unauthenticated access risks.</li><li>Verify that the specific undocumented parameter in Web Dispatcher (Extended Passport (EPP) Processing) is not set to `TRUE`.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/" rel="noopener">SecurityWeek</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siemens and Schneider Electric warn of Java4Shell impact on industrial systems · Threat Desk</title>
+<meta name="description" content="CISA advisories detail how the Java4Shell vulnerability affects specific versions of Siemens Industrial Edge and Schneider Electric products, urging immediate updates or network isolation.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Siemens and Schneider Electric warn of Java4Shell impact on industrial systems">
+<meta property="og:description" content="CISA advisories detail how the Java4Shell vulnerability affects specific versions of Siemens Industrial Edge and Schneider Electric products, urging immediate updates or network isolation.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/09/siemens-and-schneider-electric-warn-of-java4shell-impact-on/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/986/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#2563eb" href="/threat-desk/section/advisories/">Advisories</a>
+<time datetime="2026-12-09T09:12:08+00:00">2026-12-09 09:12 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Siemens and Schneider Electric warn of Java4Shell impact on industrial systems</h1>
+<p class="standfirst">CISA advisories detail how the Java4Shell vulnerability affects specific versions of Siemens Industrial Edge and Schneider Electric products, urging immediate updates or network isolation.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-114938" rel="noopener">CVE-2026-114938</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/986/large.webp" srcset="/threat-desk/assets/media/986/card.webp 480w, /threat-desk/assets/media/986/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-114938" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>CISA has published advisories (ICSA-26-342-07 and ICSA-26-342-04) addressing the impact of CVE-2026-114938, known as Java4Shell, on industrial control systems. The vulnerability is a heap-based buffer overflow in the Compiler component of Oracle Java SE, Oracle GraalVM for JDK, and Oracle GraalVM Enterprise Edition. It allows an unauthenticated attacker with network access to compromise the affected Java components, potentially leading to system takeover.</p><p>Siemens states that its Industrial Edge Management (IEM) products are affected if they run an affected JVM on Intel or AMD chips supporting x86-64 architecture with AVX-512 VBMI. The company has released fixed versions for Industrial Edge Management Pro V1, V2, and Virtual. Schneider Electric has identified multiple affected products, including Energy Management System Plus, EcoStruxure Energy Operation, and various PowerChute and EcoStruxure IT components. Schneider Electric is currently investigating the full impact and has not yet released a specific remediation for all listed products, though it notes that failure to apply mitigations risks compromise.</p><p>The vulnerability is rated with a CVSS 3.1 base score of 8.1 (High). It is difficult to exploit, requiring specific conditions such as untrusted Base64 data reaching specific decoder functions and a JIT-compiled decoder. CISA does not currently list CVE-2026-114938 in its Known Exploited Vulnerabilities Catalog.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Siemens: Industrial Edge Management Pro V1 &lt;1.15.21, Industrial Edge Management Pro V2 &lt;2.3.3, Industrial Edge Management Virtual &lt;3.0.3. Schneider Electric: Energy Management System Plus (all), EcoStruxure Energy Operation (all), PowerChute Network Shutdown &lt;=5.2, PowerChute Serial Shutdown &lt;=1.6, PowerChute Network Advanced 1.0.0|1.0.1, EcoStruxure IT Data Center Expert &gt;=9.0, EcoStruxure IT Gateway &gt;=2.0.0.20|&lt;=2.3.0.10 or &gt;=1.21.0.6|&lt;=1.24.0.12, EcoStruxure Security Expert - Enterprise Download Service &lt;1.0.23 or &gt;=1.0.23, EcoStruxure Enterprise Server &gt;=7.1. Underlying Java: Oracle Java SE 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK 17.0.21.0.3, 21.0.13.0.3; Oracle GraalVM Enterprise Edition 21.3.20.0.3.</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Update Siemens Industrial Edge Management Pro V1 to 1.15.21 or later, Pro V2 to 2.3.3 or later, and Virtual to 3.0.3 or later.</li><li>Block direct internet access to Siemens IEM Pro and IEM Virtual, limiting inbound access to authorised sources via firewall rules.</li><li>Monitor Schneider Electric for updated remediation guidance, as they are still investigating the impact on their products.</li><li>Verify that underlying Java runtimes are updated to versions not listed in the CVE-2026-114938 advisory.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07" rel="noopener">CISA advisories</a></li><li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04" rel="noopener">CISA advisories</a></li><li><a href="https://securityaffairs.com/204767/security/security-affairs-newsletter-round-607-by-pierluigi-paganini-international-edition.html" rel="noopener">Security Affairs</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-114938" rel="noopener">Official record for CVE-2026-114938 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

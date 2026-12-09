@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pluto Security audit finds 100+ flaws in MCP servers · Threat Desk</title>
+<meta name="description" content="Pluto Security researchers identified over 100 vulnerabilities in widely used Model Context Protocol (MCP) servers, exposing AI systems to manipulation and network infiltration.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Pluto Security audit finds 100+ flaws in MCP servers">
+<meta property="og:description" content="Pluto Security researchers identified over 100 vulnerabilities in widely used Model Context Protocol (MCP) servers, exposing AI systems to manipulation and network infiltration.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/09/pluto-security-audit-finds-100-flaws-in-mcp-servers/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/997/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-09T09:15:00+00:00">2026-12-09 09:15 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Pluto Security audit finds 100+ flaws in MCP servers</h1>
+<p class="standfirst">Pluto Security researchers identified over 100 vulnerabilities in widely used Model Context Protocol (MCP) servers, exposing AI systems to manipulation and network infiltration.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/997/large.webp" srcset="/threat-desk/assets/media/997/card.webp 480w, /threat-desk/assets/media/997/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="" decoding="async"><figcaption></figcaption></figure>
+<div class="body"><p>Israeli cybersecurity firm Pluto Security has disclosed more than 100 vulnerabilities in Model Context Protocol (MCP) servers, a standard developed by Anthropic to connect AI applications to external data sources and workflows. According to the researchers, 53 of these flaws have been publicly disclosed, with 39 assigned CVE identifiers. The audit covered both open-source projects and vendor-specific implementations from major technology companies including Microsoft, Google, and Amazon Web Services.</p><p>Gil Maman, CTO at Pluto, attributed the prevalence of these flaws to the rapid, often unvetted deployment of MCP servers created using &#x27;vibe-coding&#x27; tools. He noted that the original MCP protocol lacked authentication features, a design weakness he compared to early HTTP. The most common vulnerability class identified was DNS rebinding, which affected more than half of the analysed servers. This technique allows a threat actor to bypass same-origin policy protections by tricking a browser into trusting an external domain as part of the internal network, potentially granting privileged access to the local MCP server.</p><p>Maman stated that many organisations are deploying these servers without adequate security reviews, despite the high value they represent to attackers. While some maintainers have patched reported issues, others have not, partly due to an influx of AI-generated bug reports. Pluto researchers are scheduled to present further details on exploit chains at Black Hat Europe this week.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">MCP servers, including vendor-specific implementations from Microsoft, Google, and Amazon Web Services</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Vet MCP server software for security flaws before deployment</li><li>Implement governance and security controls around MCP infrastructure</li><li>Check for and apply patches for known DNS rebinding vulnerabilities</li><li>Review existing MCP implementations for unvetted third-party code</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem" rel="noopener">Dark Reading</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

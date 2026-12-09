@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft patches critical NemesIIS flaw enabling unauthenticated RCE · Threat Desk</title>
+<meta name="description" content="A critical logic error in .NET Framework allows remote code execution on default IIS configurations with a single HTTP request, fixed in the December 2026 Patch Tuesday update.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Microsoft patches critical NemesIIS flaw enabling unauthenticated RCE">
+<meta property="og:description" content="A critical logic error in .NET Framework allows remote code execution on default IIS configurations with a single HTTP request, fixed in the December 2026 Patch Tuesday update.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/09/microsoft-patches-critical-nemesiis-flaw-enabling-unauthenticated-rce/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/988/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-09T09:12:11+00:00">2026-12-09 09:12 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Microsoft patches critical NemesIIS flaw enabling unauthenticated RCE</h1>
+<p class="standfirst">A critical logic error in .NET Framework allows remote code execution on default IIS configurations with a single HTTP request, fixed in the December 2026 Patch Tuesday update.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748" rel="noopener">CVE-2026-142748</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/988/large.webp" srcset="/threat-desk/assets/media/988/card.webp 480w, /threat-desk/assets/media/988/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-142748" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Microsoft has released a security update for CVE-2026-142748, dubbed NemesIIS, a critical vulnerability in the .NET Framework that enables unauthenticated remote code execution on Internet Information Services (IIS) servers. The flaw, rated CVSS 9.8, stems from ASP.NET runtime compilation and allows an attacker to execute code with the permissions of the affected web application using a single HTTP request. Searchlight Cyber reproduced the issue on a fresh Windows installation with default IIS and ASP.NET settings, noting that no custom site or user account was required.</p><p>Microsoft stated it had not detected active exploitation at the time of the advisory but assessed the likelihood of exploitation as &quot;More Likely.&quot; The vulnerability was discovered by Searchlight Cyber researcher Adam Kues, who utilised OpenAI’s Daybreak models to analyse IIS configurations. While the primary fix addresses the .NET Framework, Microsoft noted that third-party applications and web frameworks relying on the affected compilation process may also be exposed. .NET Core and .NET 5 or later are not affected by this specific CVE.</p><p>The fix was distributed on 8 December 2026 as part of the monthly Patch Tuesday release, which addressed 1,326 vulnerabilities. Administrators are advised to prioritise internet-facing IIS and Exchange servers, as well as internal systems running .NET Framework. Although network filtering can provide an additional layer of defence, it does not replace the need to install the applicable security update and restart the affected systems.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Windows Server 2012 through 2025 (Searchlight Cyber research range); Microsoft update table lists Windows Server 2016, 2019, 2022, and 2025 with .NET Framework 3.5 and 4.8/4.8.1</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Install the applicable Microsoft security update (e.g. KB5137287 or KB5137284 for Windows Server 2022) and restart the system.</li><li>Prioritise patching internet-facing IIS and Exchange servers, then check internal systems and third-party applications using .NET Framework.</li><li>Verify that the update is installed and that hosted applications function correctly after the restart.</li><li>Preserve IIS logs and review unexpected changes to web files or installed modules if signs of prior compromise are detected.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/nemesiis-vulnerability/" rel="noopener">Cyber Security News</a></li><li><a href="https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html" rel="noopener">The Hacker News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748" rel="noopener">Official record for CVE-2026-142748 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
