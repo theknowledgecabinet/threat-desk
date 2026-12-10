@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six 7-Zip and p7zip flaws allow potential code execution via crafted disk images · Threat Desk</title>
+<meta name="description" content="Two heap buffer overflows in legacy 7-Zip and p7zip versions allow potential code execution when processing malicious SquashFS or Qcow files, though no active exploitation has been reported.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Six 7-Zip and p7zip flaws allow potential code execution via crafted disk images">
+<meta property="og:description" content="Two heap buffer overflows in legacy 7-Zip and p7zip versions allow potential code execution when processing malicious SquashFS or Qcow files, though no active exploitation has been reported.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/10/six-7-zip-and-p7zip-flaws-allow-potential-code-execution-via-crafted/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1185/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-10T17:16:37+00:00">2026-12-10 17:16 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Six 7-Zip and p7zip flaws allow potential code execution via crafted disk images</h1>
+<p class="standfirst">Two heap buffer overflows in legacy 7-Zip and p7zip versions allow potential code execution when processing malicious SquashFS or Qcow files, though no active exploitation has been reported.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-138296" rel="noopener">CVE-2026-138296</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-139947" rel="noopener">CVE-2026-139947</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-139948" rel="noopener">CVE-2026-139948</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-139949" rel="noopener">CVE-2026-139949</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-139950" rel="noopener">CVE-2026-139950</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-139951" rel="noopener">CVE-2026-139951</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/1185/large.webp" srcset="/threat-desk/assets/media/1185/card.webp 480w, /threat-desk/assets/media/1185/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-138296, CVE-2026-139947, CVE-2026-139948" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>Security researcher Sujit Jaunjal disclosed six vulnerabilities on 7 December 2026 affecting older versions of 7-Zip, the Unix port p7zip, and the p7zip-project fork. The most severe issues, CVE-2026-138296 and CVE-2026-139947, are heap buffer overflows in the SquashFS and Qcow handlers respectively. According to NVD records, both carry a CVSS 4.0 base score of 8.5 (high) and could allow an attacker to execute code if a vulnerable system processes a crafted disk image.</p><p>The remaining four flaws cause crashes or expose small amounts of memory. CVE-2026-139948 and CVE-2026-139949 trigger crashes in DMG and VHD processing, while CVE-2026-139950 and CVE-2026-139951 expose memory bytes in HFS+ metadata and Windows PE version entries. CISA has not listed any of these vulnerabilities in its Known Exploited Vulnerabilities Catalog, and the disclosure did not report successful attacks in the wild.</p><p>Jaunjal noted that 7-Zip identifies these formats by internal signatures rather than file extensions, meaning a file does not need to resemble a disk image to trigger the code paths. This is particularly relevant for services that automatically inspect uploads or test archives. The original 7-Zip project fixed these bugs between 2016 and 2024 without issuing security advisories, but older ports and forks never adopted those changes.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">7-Zip before 21.02 (for CVE-2026-138296 and CVE-2026-139947), before 24.05 (for CVE-2026-139948), before 23.01 (for CVE-2026-139949); p7zip 16.02; p7zip-project p7zip through 17.06</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Upgrade to 7-Zip 24.05 or later, which contains fixes for all six flaws.</li><li>Verify which binary upload services, scripts, and scheduled jobs actually call, as package names may not reflect the underlying code.</li><li>Keep untrusted files away from legacy p7zip builds until they are replaced or patched.</li><li>Check distribution security updates, as Debian 11 and 12 systems with current updates are reported as not affected.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/multiple-7zip-vulnerabilities/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138296" rel="noopener">Official record for CVE-2026-138296 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139947" rel="noopener">Official record for CVE-2026-139947 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139948" rel="noopener">Official record for CVE-2026-139948 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139949" rel="noopener">Official record for CVE-2026-139949 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
