@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NGINX patches six flaws including memory leak and worker crashes · Threat Desk</title>
+<meta name="description" content="NGINX released version 1.30.9 to fix six vulnerabilities, including a medium-severity memory disclosure and multiple use-after-free and buffer overflow issues.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="NGINX patches six flaws including memory leak and worker crashes">
+<meta property="og:description" content="NGINX released version 1.30.9 to fix six vulnerabilities, including a medium-severity memory disclosure and multiple use-after-free and buffer overflow issues.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/10/nginx-patches-six-flaws-including-memory-leak-and-worker-crashes/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1113/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-10T09:16:35+00:00">2026-12-10 09:16 UTC</time><span class="sev sev-medium">MEDIUM</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>NGINX patches six flaws including memory leak and worker crashes</h1>
+<p class="standfirst">NGINX released version 1.30.9 to fix six vulnerabilities, including a medium-severity memory disclosure and multiple use-after-free and buffer overflow issues.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-137663" rel="noopener">CVE-2026-137663</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-141128" rel="noopener">CVE-2026-141128</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-141132" rel="noopener">CVE-2026-141132</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-141133" rel="noopener">CVE-2026-141133</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-141135" rel="noopener">CVE-2026-141135</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-141138" rel="noopener">CVE-2026-141138</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/1113/large.webp" srcset="/threat-desk/assets/media/1113/card.webp 480w, /threat-desk/assets/media/1113/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-141133" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>NGINX released version 1.30.9 on 9 December 2026 to address six security vulnerabilities affecting request handling, TLS 1.3, HTTP/3, and MP4 processing. The fixes are also available in the mainline release, NGINX Open Source 1.31.11. These disclosures are separate from the November NGINX2Root vulnerabilities, meaning servers patched for the earlier round still require this update.</p><p>The most notable issue, CVE-2026-141133, allows a remote unauthenticated attacker to read uninitialized worker memory under specific configurations. According to the F5 security advisory, this occurs when the root or alias directive is built from a variable containing a null character and the server exposes $document_root to clients. F5 rates the issue as medium severity, noting it affects traffic handling rather than the management interface.</p><p>The remaining five vulnerabilities include use-after-free errors in request body handling and HTTP/3 OCSP stapling, a worker crash during TLS 1.3 keepalive connections, and buffer overflows in header processing and the ngx_http_mp4_module. NGINX credited memN0ps of Palo Alto Networks Unit 42 with reporting the memory disclosure flaw.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">NGINX Open Source 0.7.44–1.31.10; NGINX Plus (specific versions vary by CVE, e.g. R33-R36 branches for CVE-2026-141133)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Upgrade to NGINX Open Source 1.30.9 or 1.31.11.</li><li>For NGINX Plus, check F5’s advisory for specific fixed versions, such as 37.3.2.1 or 37.0.10.1 for CVE-2026-141133.</li><li>If an upgrade is delayed, avoid building root or alias directives from variables that can contain null characters to mitigate the memory leak.</li><li>Verify that the patched build is running on internet-facing servers after deployment.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/nginx-vulnerability-expose-memory/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-141133" rel="noopener">Official record for CVE-2026-141133 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

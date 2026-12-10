@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ETH Zurich researchers unveil &#x27;Dolos&#x27; steganographic prompt injection · Threat Desk</title>
+<meta name="description" content="A new attack hides malicious instructions inside images to manipulate AI agents, making reverse engineering significantly harder for defenders.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="ETH Zurich researchers unveil &#x27;Dolos&#x27; steganographic prompt injection">
+<meta property="og:description" content="A new attack hides malicious instructions inside images to manipulate AI agents, making reverse engineering significantly harder for defenders.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/10/eth-zurich-researchers-unveil-dolos-steganographic-prompt-injection/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1121/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-10T09:19:18+00:00">2026-12-10 09:19 UTC</time><span class="sev sev-high">HIGH</span></div>
+<h1>ETH Zurich researchers unveil &#x27;Dolos&#x27; steganographic prompt injection</h1>
+<p class="standfirst">A new attack hides malicious instructions inside images to manipulate AI agents, making reverse engineering significantly harder for defenders.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/1121/large.webp" srcset="/threat-desk/assets/media/1121/card.webp 480w, /threat-desk/assets/media/1121/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="An image hiding invisible instructions visible only to AI" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Researchers from ETH Zurich have developed an attack technique called Dolos, which uses steganography to embed malicious prompt injection instructions within seemingly harmless images. Unlike traditional prompt injections written in plain text, Dolos encodes adversarial behaviour that is readable by AI agents but invisible to humans. The image appears benign until a specific trigger phrase is encountered, allowing the agent to behave normally until the malicious instruction is activated.</p><p>The technique is designed to resist reverse engineering. According to the research paper, a defender who knows an image is malicious and queries the targeted model recovers the payload in only 6% of cases, compared to 77%–81% for prior attacks. When the targeted model is unknown, defenders perform no better than chance at identifying it among seven candidates. This obfuscation complicates incident response, as security teams may struggle to determine the attacker&#x27;s intent or the scope of data accessed.</p><p>Experts advise organisations to treat AI agent security with increased caution. James Pham, co-founder of Opsin Security, noted that a successful initial test does not prove an agent will stay within its assignment if it encounters a trigger later. He recommends limiting agent access, ensuring that an agent reading documents does not automatically have the ability to send them outside the company, and monitoring behaviour to restrict actions that fall outside the agent&#x27;s job description.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">AI agents, open models</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Limit AI agent access to prevent unauthorised data exfiltration</li><li>Monitor agent behaviour to restrict actions outside their defined scope</li><li>Maintain clear visibility of all deployed AI agents and their permissions</li><li>Require separate approval for high-risk actions such as transferring sensitive data</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images" rel="noopener">Dark Reading</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
