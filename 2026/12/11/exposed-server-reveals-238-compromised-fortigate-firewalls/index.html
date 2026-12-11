@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exposed server reveals 238 compromised FortiGate firewalls · Threat Desk</title>
+<meta name="description" content="SOCRadar discovered a ransomware staging server that allegedly exposed stolen configurations and backdoor accounts for 238 FortiGate devices, revealing a campaign to breach corporate networks.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Exposed server reveals 238 compromised FortiGate firewalls">
+<meta property="og:description" content="SOCRadar discovered a ransomware staging server that allegedly exposed stolen configurations and backdoor accounts for 238 FortiGate devices, revealing a campaign to breach corporate networks.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/11/exposed-server-reveals-238-compromised-fortigate-firewalls/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1211/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-11T09:14:00+00:00">2026-12-11 09:14 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Exposed server reveals 238 compromised FortiGate firewalls</h1>
+<p class="standfirst">SOCRadar discovered a ransomware staging server that allegedly exposed stolen configurations and backdoor accounts for 238 FortiGate devices, revealing a campaign to breach corporate networks.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2024-55591" rel="noopener">CVE-2024-55591</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2025-24472" rel="noopener">CVE-2025-24472</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/1211/large.webp" srcset="/threat-desk/assets/media/1211/card.webp 480w, /threat-desk/assets/media/1211/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Leaked data packets in a fishing net over a shipwreck" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Cybersecurity firm SOCRadar identified an unauthenticated Python HTTP server that exposed a threat actor’s working directory. The files, collected between 3 and 7 October 2026, contained stolen administrative session cookies for 238 FortiGate firewalls across 27 countries, along with 60 exported firewall configurations and ransomware encryptors branded as “Contracon.”</p><p>Researchers found that the attacker used malicious FortiOS Automation Stitches to automatically restore a rogue administrator account named “forticloud-sync” daily, ensuring persistent access even if the account was removed. Faruk Sener, Senior Threat Researcher at SOCRadar, noted that while the initial compromise method is unclear, the backdoor account names match those observed in public reporting on the mass exploitation of FortiOS authentication-bypass vulnerabilities CVE-2024-55591 and CVE-2025-24472.</p><p>The threat actor used credentials recovered from the configurations to infiltrate corporate networks via VPN, targeting Windows domains, virtualization platforms, and backup infrastructure. SOCRadar believes Contracon is a private brand used by an affiliate linked to The Gentlemen’s ransomware gang, as no dedicated data leak site has been found for the Contracon brand.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Fortinet FortiGate firewalls</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Audit FortiGate devices for unauthorized administrator accounts, particularly those named &#x27;forticloud-sync&#x27;.</li><li>Check for malicious FortiOS Automation Stitches rules, especially those named &#x27;Automatically Syncing&#x27; or &#x27;Forticloud-Sync&#x27;.</li><li>Rebuild affected devices and rotate administrator, VPN, and LDAP credentials if compromise is suspected.</li><li>Restrict access to management interfaces and reissue VPN certificates.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/" rel="noopener">BleepingComputer</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

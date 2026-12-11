@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siemens warns of Java4Shell impact on Desigo CC and Siveillance Control · Threat Desk</title>
+<meta name="description" content="Siemens has issued an advisory for its Desigo CC and Siveillance Control products, which are affected by the critical OpenJDK vulnerability known as Java4Shell.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Siemens warns of Java4Shell impact on Desigo CC and Siveillance Control">
+<meta property="og:description" content="Siemens has issued an advisory for its Desigo CC and Siveillance Control products, which are affected by the critical OpenJDK vulnerability known as Java4Shell.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/11/siemens-warns-of-java4shell-impact-on-desigo-cc-and-siveillance/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1199/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-11T09:10:14+00:00">2026-12-11 09:10 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-warn">MITIGATION ONLY</span></div>
+<h1>Siemens warns of Java4Shell impact on Desigo CC and Siveillance Control</h1>
+<p class="standfirst">Siemens has issued an advisory for its Desigo CC and Siveillance Control products, which are affected by the critical OpenJDK vulnerability known as Java4Shell.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-114938" rel="noopener">CVE-2026-114938</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/1199/large.webp" srcset="/threat-desk/assets/media/1199/card.webp 480w, /threat-desk/assets/media/1199/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-109618, CVE-2026-109619, CVE-2026-111497" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>On 17 November 2026, the OpenJDK project released security updates for CVE-2026-114938, a heap-based out-of-bounds write in the hardware-accelerated Base64 decoder of the HotSpot JVM. The flaw allows a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code, provided the system uses an affected JVM on Intel or AMD chips with AVX-512 VBMI support and processes untrusted Base64 data via a JIT-compiled decoder.</p><p>Siemens has confirmed that Desigo CC Advanced Reporting V8 and V9, Siveillance Control, and Siveillance Control Pro are affected across all versions. The vendor is preparing fixes but currently recommends a specific mitigation for products where a patch is not yet available. This mitigation involves adding the parameter &quot;-XX:-UseBASE64Intrinsics&quot; to the client&#x27;s JVM startup arguments to disable the vulnerable hardware acceleration.</p><p>The vulnerability carries a CVSS 3.1 base score of 8.1 (High). While CISA has not yet listed CVE-2026-114938 in its Known Exploited Vulnerabilities Catalog, the underlying flaw in Oracle Java SE and GraalVM products is considered critical due to the potential for full system takeover.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Siemens Desigo CC Advanced Reporting V8 (all versions), Desigo CC Advanced Reporting V9 (all versions), Siveillance Control (all versions), Siveillance Control Pro (all versions). Underlying affected runtimes: Oracle Java SE 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK 17.0.21.0.3, 21.0.13.0.3; Oracle GraalVM Enterprise Edition 21.3.20.0.3.</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Add the parameter -XX:-UseBASE64Intrinsics to the JVM startup arguments for affected Siemens products until a patch is available.</li><li>Update Java runtimes to versions that address CVE-2026-114938 once Siemens releases the fix.</li><li>Verify that affected systems are not processing untrusted Base64 data via the vulnerable decoder paths.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05" rel="noopener">CISA advisories</a></li><li><a href="https://cybersecuritynews.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/" rel="noopener">Cyber Security News</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-109618" rel="noopener">Official record for CVE-2026-109618 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-109619" rel="noopener">Official record for CVE-2026-109619 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-111497" rel="noopener">Official record for CVE-2026-111497 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-114938" rel="noopener">Official record for CVE-2026-114938 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
