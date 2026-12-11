@@ -1,12 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-12-11T09:17:14+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/</loc><lastmod>2026-12-11T16:59:44+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/about/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/vulnerabilities/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/advisories/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/threats/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/incidents/</loc></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/section/policy/</loc></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/dragos-documents-turntag-malware-targeting-rockwell-plcs/</loc><lastmod>2026-12-11T16:59:44+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/pacific-blue-cross-cyberattack-disrupts-payments-for-bc-clinics/</loc><lastmod>2026-12-11T16:59:21+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/lawmaker-claims-fbi-hack-exposed-data-of-100-000-individuals/</loc><lastmod>2026-12-11T16:58:57+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/fbi-confirms-shinyhunters-breach-exposed-data-of-100-000-individuals/</loc><lastmod>2026-12-11T16:58:32+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/microsoft-patches-actively-exploited-iis-zero-day-cve-2026-105519/</loc><lastmod>2026-12-11T16:58:07+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/palo-alto-pan-os-saml-flaw-targeted-in-dos-attacks/</loc><lastmod>2026-12-11T16:57:17+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/fbi-recruitment-portal-breach-exposes-data-of-100-000/</loc><lastmod>2026-12-11T16:56:54+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/microsoft-patches-exploited-iis-zero-day-cve-2026-105519/</loc><lastmod>2026-12-11T16:55:36+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/intel-details-etherscape-vm-escape-via-network-card-drivers/</loc><lastmod>2026-12-11T16:55:20+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/flashhill-bootkit-persists-on-citrix-netscaler-after-reboots-and/</loc><lastmod>2026-12-11T16:54:22+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/microsoft-warns-of-active-exploitation-of-second-critical-iis-flaw/</loc><lastmod>2026-12-11T16:54:05+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/avant-data-breach-affects-nearly-11-million-people-via-third-party/</loc><lastmod>2026-12-11T16:53:54+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/plume-castle-exploits-sharepoint-zero-day-deploys-netscaler-bootkit/</loc><lastmod>2026-12-11T16:53:33+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/german-police-dismantle-chaos-ransomware-infrastructure/</loc><lastmod>2026-12-11T16:53:09+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/crowdstrike-chinese-group-uses-artex-ai-to-target-290-organisations/</loc><lastmod>2026-12-11T16:52:53+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/github-confirms-theft-of-4-300-internal-repositories-in-may-breach/</loc><lastmod>2026-12-11T16:51:22+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/threat-actors-probe-microsoft-iis2bleed-flaw/</loc><lastmod>2026-12-11T16:51:06+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/immigration-portals-exposed-to-unauthorised-visa-control/</loc><lastmod>2026-12-11T16:50:54+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/cisa-adds-six-flaws-to-kev-including-linux-kernel-and-net/</loc><lastmod>2026-12-11T16:50:50+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/us-cyber-command-networks-reportedly-breached-dod-isolates-software/</loc><lastmod>2026-12-11T16:50:33+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/china-nexus-group-exploited-sharepoint-zero-day-for-two-months/</loc><lastmod>2026-12-11T16:50:10+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/gitlab-embeds-hidden-instructions-for-ai-agents-in-work-items/</loc><lastmod>2026-12-11T16:48:17+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/cisco-ios-snmpv3-flaw-bypasses-access-controls/</loc><lastmod>2026-12-11T16:48:17+00:00</lastmod></url>
+<url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/fortinet-patches-unauthenticated-dos-flaws-in-fortianalyzer-and/</loc><lastmod>2026-12-11T16:47:55+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/google-pays-75-000-for-formbox-template-injection-flaw/</loc><lastmod>2026-12-11T09:17:14+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/android-18-beta-1-adds-nfc-relay-protections-and-rust-png-codec/</loc><lastmod>2026-12-11T09:16:52+00:00</lastmod></url>
 <url><loc>https://theknowledgecabinet.github.io/threat-desk/2026/12/11/australia-fines-tiktok-a-364-000-over-social-media-ban-compliance/</loc><lastmod>2026-12-11T09:16:37+00:00</lastmod></url>

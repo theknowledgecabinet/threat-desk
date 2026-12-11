@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrowdStrike: Chinese group uses ARTEX AI to target 290 organisations · Threat Desk</title>
+<meta name="description" content="CrowdStrike reports that a China-linked group used the ARTEX AI framework to target approximately 290 entities, identifying new malware families in the process.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="CrowdStrike: Chinese group uses ARTEX AI to target 290 organisations">
+<meta property="og:description" content="CrowdStrike reports that a China-linked group used the ARTEX AI framework to target approximately 290 entities, identifying new malware families in the process.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/11/crowdstrike-chinese-group-uses-artex-ai-to-target-290-organisations/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1249/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#d97706" href="/threat-desk/section/threats/">Threat activity</a>
+<time datetime="2026-12-11T16:52:53+00:00">2026-12-11 16:52 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span></div>
+<h1>CrowdStrike: Chinese group uses ARTEX AI to target 290 organisations</h1>
+<p class="standfirst">CrowdStrike reports that a China-linked group used the ARTEX AI framework to target approximately 290 entities, identifying new malware families in the process.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/1249/large.webp" srcset="/threat-desk/assets/media/1249/card.webp 480w, /threat-desk/assets/media/1249/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Research lab with glowing devices on a table" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>CrowdStrike said in a 10 December update that a China-linked group tracked as VAPOR PANDA has used the ARTEX AI framework to target approximately 290 organisations across nearly 60 countries and territories. The campaign, which expanded since its initial disclosure in October 2026, focused on government ministries, telecom providers, research organisations, and companies in the defence, semiconductor, and critical minerals sectors. CrowdStrike noted that the figure represents targeted organisations rather than confirmed breaches, though the group has compromised new targets and revisited previous ones.</p><p>Researchers identified two previously undocumented malware families: Pressgang, a Linux implant supporting remote commands and file transfers, and Graphode, a Windows backdoor that uses Microsoft OneDrive and the Microsoft Graph API for communication. The group also staged BLOODALCHEMY and Cobalt Strike, although direct deployment of the latter was not observed. CrowdStrike believes a single operator likely directed the campaign, issuing around 200 short Chinese-language prompts while AI agents handled the bulk of the work, resulting in at least 357,953 calls to large language models across 9,068 agent sessions.</p><p>The automation allowed for rapid exploitation, with some tasks producing high- or critical-severity findings within 11 minutes to two and a half hours. In one instance, a password-spraying attempt locked 129 of 135 accounts at a single organisation in 11 minutes. CrowdStrike stated that the group’s primary route into networks remained the exploitation of internet-facing applications, though phishing was also employed, including pages seeking account passwords or Microsoft 365 tokens.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">n/a</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Monitor for bursts of failed sign-ins, mass account lockouts, and clusters of newly created web shells.</li><li>Implement credential revocation, deny-all identity policies, and web application firewall blocks.</li><li>Ensure endpoint monitoring coverage, as the operator sought systems without CrowdStrike’s Falcon sensor rather than disabling it.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/artex-ai/" rel="noopener">Cyber Security News</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

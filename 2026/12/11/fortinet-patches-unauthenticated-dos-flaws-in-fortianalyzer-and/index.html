@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fortinet patches unauthenticated DoS flaws in FortiAnalyzer and FortiManager · Threat Desk</title>
+<meta name="description" content="Fortinet has released fixes for two high-severity race condition and comparison vulnerabilities that allow unauthenticated remote attackers to cause denial of service.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="Fortinet patches unauthenticated DoS flaws in FortiAnalyzer and FortiManager">
+<meta property="og:description" content="Fortinet has released fixes for two high-severity race condition and comparison vulnerabilities that allow unauthenticated remote attackers to cause denial of service.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/11/fortinet-patches-unauthenticated-dos-flaws-in-fortianalyzer-and/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1240/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#dc2626" href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a>
+<time datetime="2026-12-11T16:47:55+00:00">2026-12-11 16:47 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>Fortinet patches unauthenticated DoS flaws in FortiAnalyzer and FortiManager</h1>
+<p class="standfirst">Fortinet has released fixes for two high-severity race condition and comparison vulnerabilities that allow unauthenticated remote attackers to cause denial of service.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-149134" rel="noopener">CVE-2026-149134</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-149135" rel="noopener">CVE-2026-149135</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/1240/large.webp" srcset="/threat-desk/assets/media/1240/card.webp 480w, /threat-desk/assets/media/1240/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Cracked circuit padlock with a broken trace and sparks" decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>Fortinet has disclosed two vulnerabilities, CVE-2026-149134 and CVE-2026-149135, affecting FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, and FortiManager Cloud. The first, a race condition in the httpd component (CWE-362), allows an unauthenticated remote attacker to corrupt Apache worker memory via concurrent crafted HTTP requests, resulting in denial of service. Fortinet rates this issue with a CVSSv3 score of 7.5.</p><p>The second vulnerability, an incorrect comparison in the clusterd component (CWE-697), also permits an unauthenticated remote attacker to perform a denial of service attack via HTTP requests. This flaw carries a higher CVSSv3 score of 8.2. Fortinet noted that FortiManager and FortiManager Cloud are only impacted by the second vulnerability if FortiAnalyzer features are enabled (faz-status set to enable).</p><p>Both issues were discovered internally by Loic Pantano of the Fortinet Product Security team. Fortinet stated that neither vulnerability is currently known to be exploited in the wild. Fixes are available for the 8.0 branch, while updates for the 7.6 branch are described as upcoming.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">FortiAnalyzer 8.0.0 through 8.0.2 (CVE-2026-149134); FortiAnalyzer 7.6.0 through 7.6.9 (CVE-2026-149134); FortiAnalyzer 8.0.0 through 8.0.3 (CVE-2026-149135); FortiAnalyzer 7.6.4 through 7.6.9 (CVE-2026-149135); FortiAnalyzer 7.4.7 through 7.4.11 (CVE-2026-149135); FortiAnalyzer 7.2.0 through 7.2.12 (CVE-2026-149135); FortiManager 8.0.0 through 8.0.2 (CVE-2026-149134); FortiManager 7.6.0 through 7.6.9 (CVE-2026-149134); FortiManager 8.0.0 through 8.0.3 (CVE-2026-149135); FortiManager 7.6.4 through 7.6.9 (CVE-2026-149135); FortiManager 7.4.7 through 7.4.11 (CVE-2026-149135); FortiManager 7.2.0 through 7.2.12 (CVE-2026-149135); FortiAnalyzer Cloud and FortiManager Cloud versions mirror the on-premises affected ranges.</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Upgrade FortiAnalyzer and FortiManager 8.0 to version 8.0.3 or above to address CVE-2026-149134.</li><li>Apply the upcoming 7.6.10 update or 8.0.4 update when released to address CVE-2026-149135.</li><li>For CVE-2026-149135, restrict access to FortiAnalyzer or FortiManager (with FAZ enabled) to specific IP addresses using the log device-selector or local-in policies as a workaround.</li><li>Monitor Fortinet PSIRT for the release of the 7.6.10 and 8.0.4 patches.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://fortiguard.fortinet.com/psirt/FG-IR-26-292" rel="noopener">Fortinet PSIRT</a></li><li><a href="https://fortiguard.fortinet.com/psirt/FG-IR-26-293" rel="noopener">Fortinet PSIRT</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

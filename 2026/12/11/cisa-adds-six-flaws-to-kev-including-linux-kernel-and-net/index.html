@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CISA adds six flaws to KEV, including Linux kernel and .NET · Threat Desk</title>
+<meta name="description" content="CISA has listed six vulnerabilities in its Known Exploited Vulnerabilities Catalog, citing evidence of active exploitation against Microsoft, Cisco, F5, Linux, and WhatsApp systems.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="CISA adds six flaws to KEV, including Linux kernel and .NET">
+<meta property="og:description" content="CISA has listed six vulnerabilities in its Known Exploited Vulnerabilities Catalog, citing evidence of active exploitation against Microsoft, Cisco, F5, Linux, and WhatsApp systems.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/11/cisa-adds-six-flaws-to-kev-including-linux-kernel-and-net/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1245/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#2563eb" href="/threat-desk/section/advisories/">Advisories</a>
+<time datetime="2026-12-11T16:50:50+00:00">2026-12-11 16:50 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-bad">EXPLOITED</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>CISA adds six flaws to KEV, including Linux kernel and .NET</h1>
+<p class="standfirst">CISA has listed six vulnerabilities in its Known Exploited Vulnerabilities Catalog, citing evidence of active exploitation against Microsoft, Cisco, F5, Linux, and WhatsApp systems.</p>
+<div class="cves"><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-131530" rel="noopener">CVE-2026-131530</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748" rel="noopener">CVE-2026-142748</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-145717" rel="noopener">CVE-2026-145717</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-52910" rel="noopener">CVE-2026-52910</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-144435" rel="noopener">CVE-2026-144435</a><a class="cve" href="https://nvd.nist.gov/vuln/detail/CVE-2026-23871" rel="noopener">CVE-2026-23871</a></div>
+<figure class="hero"><img src="/threat-desk/assets/media/1245/large.webp" srcset="/threat-desk/assets/media/1245/card.webp 480w, /threat-desk/assets/media/1245/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Fact card: CVE-2026-131530, CVE-2026-142748, CVE-2026-144435" decoding="async"><figcaption>Fact card drawn from the NVD and CISA records</figcaption></figure>
+<div class="body"><p>On 9 December 2026, the US Cybersecurity and Infrastructure Security Agency (CISA) added six flaws to its Known Exploited Vulnerabilities (KEV) Catalog. The vulnerabilities affect Microsoft .NET Framework, Cisco Secure Email Gateway, two F5 product lines, the Linux kernel, and Meta’s WhatsApp for Android. CISA noted that ransomware use is unknown for all six entries, with four carrying a 12 December deadline for federal civilian agencies and requiring forensic triage.</p><p>Among the additions is CVE-2026-52910, a race condition in the Linux kernel’s BPF reuseport mechanism with a CVSS score of 7.8. SecurityWeek reported that the flaw was targeted in an LLM-assisted campaign against Apereo CAS deployments on Ubuntu 24.04 systems, though CrowdStrike said the attempts likely failed. The flaw allows a local attacker to gain root privileges or execute arbitrary code. Upstream fixes have been released in Linux stable kernel trees.</p><p>Other critical entries include CVE-2026-142748 in Microsoft .NET Framework, a code injection flaw in the ASP.NET compiler, and CVE-2026-145717 in F5 BIG-IP Access Policy Manager, which allows unauthenticated remote code execution when a Virtual Desktop Infrastructure profile is configured. F5 also disclosed CVE-2026-144435 in AI Guardrails and AI Red Team, which requires a non-default configuration setting to be exploited.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Microsoft .NET Framework (classic ASP.NET); Cisco Secure Email Gateway (AsyncOS); F5 BIG-IP Access Policy Manager (with VDI profile); F5 AI Guardrails and F5 AI Red Team; Linux kernel (BPF reuseport); WhatsApp and WhatsApp Business for Android (versions earlier than 2.26.17.4)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Apply vendor patches or workarounds for the six listed CVEs immediately.</li><li>Conduct forensic triage on systems affected by the four vulnerabilities with the 12 December deadline to check for prior compromise.</li><li>Verify configuration settings on F5 AI Guardrails and Red Team to ensure the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting is not enabled.</li><li>Identify which applications run on affected versions of .NET Framework and BIG-IP APM rather than assuming all deployments are exposed.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/" rel="noopener">Cyber Security News</a></li><li><a href="https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/" rel="noopener">SecurityWeek</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748" rel="noopener">Official record for CVE-2026-142748 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144435" rel="noopener">Official record for CVE-2026-144435 (NVD, CISA)</a></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145717" rel="noopener">Official record for CVE-2026-145717 (NVD, CISA)</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

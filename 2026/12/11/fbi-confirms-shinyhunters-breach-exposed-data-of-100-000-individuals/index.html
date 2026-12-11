@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FBI confirms ShinyHunters breach exposed data of 100,000+ individuals · Threat Desk</title>
+<meta name="description" content="The FBI told Congress that a September breach by ShinyHunters compromised sensitive records of at least 100,000 people, including security clearance materials for White House and judicial staff.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="FBI confirms ShinyHunters breach exposed data of 100,000+ individuals">
+<meta property="og:description" content="The FBI told Congress that a September breach by ShinyHunters compromised sensitive records of at least 100,000 people, including security clearance materials for White House and judicial staff.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/11/fbi-confirms-shinyhunters-breach-exposed-data-of-100-000-individuals/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1260/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#7c3aed" href="/threat-desk/section/incidents/">Incidents and breaches</a>
+<time datetime="2026-12-11T16:58:32+00:00">2026-12-11 16:58 UTC</time><span class="sev sev-critical">CRITICAL</span><span class="chip chip-bad">EXPLOITED</span><span class="chip chip-ok">PATCH AVAILABLE</span></div>
+<h1>FBI confirms ShinyHunters breach exposed data of 100,000+ individuals</h1>
+<p class="standfirst">The FBI told Congress that a September breach by ShinyHunters compromised sensitive records of at least 100,000 people, including security clearance materials for White House and judicial staff.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/1260/large.webp" srcset="/threat-desk/assets/media/1260/card.webp 480w, /threat-desk/assets/media/1260/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Broken archive cabinet leaking confidential files and data." decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>According to a 9 December letter from House Judiciary Committee Ranking Member Jamie Raskin to FBI Director Kash Patel, the FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang. The letter states the total number of affected individuals is likely significantly higher, with compromised data including personnel records for FBI agents, other law enforcement officers, and security clearance investigation materials for White House personnel, federal judges, and congressional staff.</p><p>ShinyHunters claimed to have breached FBI systems via the FBIJobs.gov recruitment portal before moving laterally into FBI-managed AWS GovCloud infrastructure, stealing between 2TB and 3TB of data. While the group initially claimed to have exploited a zero-day in Oracle PeopleSoft, the FBI stated the breach stemmed from a third-party contractor-managed platform that failed to install a security update. Raskin noted that although CISA ordered federal agencies to patch the vulnerability within three days of Oracle’s June release, the FBI restored the vulnerable systems a month later using a different, still-vulnerable version of the software.</p><p>The letter also references a separate November breach of the FBI’s National Crime Information Center (NCIC), a database containing over 18 million records used by law enforcement. Raskin alleged that Patel instructed personnel not to document the NCIC investigation in writing and limited disclosures to affected agencies. The FBI denied concealing information, stating on X that it informed Congress of the incident before the mandated timeline, but did not address the specific allegations regarding documentation or disclosure limits.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">FBIJobs.gov recruitment portal; FBI-managed AWS GovCloud infrastructure; Oracle PeopleSoft (specific version not specified); National Crime Information Center (NCIC)</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Verify that all third-party contractor-managed systems have applied the latest security updates, even if previously patched versions were replaced.</li><li>Audit lateral movement paths from public-facing recruitment portals to internal cloud infrastructure.</li><li>Ensure incident response documentation is comprehensive and complies with statutory reporting requirements to oversight bodies.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/" rel="noopener">BleepingComputer</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>

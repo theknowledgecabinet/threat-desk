@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB" data-site="soc">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub confirms theft of 4,300 internal repositories in May breach · Threat Desk</title>
+<meta name="description" content="GitHub has notified enterprise customers that a supply chain attack in May resulted in the theft of internal repositories containing limited customer management data.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/threat-desk/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/threat-desk/assets/icon-180.png">
+<link rel="manifest" href="/threat-desk/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Threat Desk" href="/threat-desk/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Threat Desk">
+<meta property="og:title" content="GitHub confirms theft of 4,300 internal repositories in May breach">
+<meta property="og:description" content="GitHub has notified enterprise customers that a supply chain attack in May resulted in the theft of internal repositories containing limited customer management data.">
+<meta property="og:url" content="https://theknowledgecabinet.github.io/threat-desk/2026/12/11/github-confirms-theft-of-4-300-internal-repositories-in-may-breach/">
+<meta property="og:image" content="https://theknowledgecabinet.github.io/threat-desk/assets/media/1248/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/threat-desk/assets/site.css">
+<script src="/threat-desk/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="/threat-desk/"><img src="/threat-desk/assets/icon-192.png" alt="" width="36" height="36"><span>Threat Desk</span></a>
+    <div class="tools"><a class="search-link" href="/threat-desk/search/">Search</a><button class="theme-toggle" type="button" aria-label="Switch light or dark">◐</button></div>
+  </div>
+  <nav class="wrap sections" aria-label="Sections"><a href="/threat-desk/section/vulnerabilities/">Vulnerabilities</a><a href="/threat-desk/section/advisories/">Advisories</a><a href="/threat-desk/section/threats/">Threat activity</a><a href="/threat-desk/section/incidents/">Incidents and breaches</a><a href="/threat-desk/section/policy/">Policy and law</a></nav>
+</header>
+<main id="main" class="wrap">
+<article class="story">
+<div class="meta-row"><a class="sec" style="--c:#7c3aed" href="/threat-desk/section/incidents/">Incidents and breaches</a>
+<time datetime="2026-12-11T16:51:22+00:00">2026-12-11 16:51 UTC</time><span class="sev sev-high">HIGH</span><span class="chip chip-bad">EXPLOITED</span></div>
+<h1>GitHub confirms theft of 4,300 internal repositories in May breach</h1>
+<p class="standfirst">GitHub has notified enterprise customers that a supply chain attack in May resulted in the theft of internal repositories containing limited customer management data.</p>
+
+<figure class="hero"><img src="/threat-desk/assets/media/1248/large.webp" srcset="/threat-desk/assets/media/1248/card.webp 480w, /threat-desk/assets/media/1248/large.webp 1200w" sizes="(min-width: 900px) 760px, 100vw" width="1200" height="800" alt="Ivy leaking data from a slightly ajar gate in a garden." decoding="async"><figcaption>AI-generated illustration</figcaption></figure>
+<div class="body"><p>GitHub announced on Thursday that it has completed its investigation into a cyberattack that began on 18 May. The company determined that attackers copied approximately 4,300 private internal repositories, roughly 500 more than initially reported. The TeamPCP hacking group claimed responsibility for the incident in May and stated it intended to sell the stolen data for at least $50,000.</p><p>The breach originated when an employee’s Nx Console extension for Visual Studio Code received a malicious automatic update. Attackers used stolen credentials to access secrets through workflows in 11 repositories and download thousands of others, also targeting GitHub’s internal Slack workspace. GitHub stated that the compromised repositories contained limited customer information, including records for managing and supporting accounts, as well as some individuals’ names and professional contact details. No data hosted within customer enterprises, organisations, or repositories was impacted.</p><p>GitHub contained the incident on 23 May after temporarily suspending production deployments for eight hours to replace sensitive credentials and a compromised GitHub Enterprise Server software update signing key. A security review of the stolen code identified a limited number of vulnerabilities, which the company says have been addressed and were not externally reachable. GitHub is now strengthening restrictions on employee software extensions and developing mechanisms to automatically disable suspicious access tokens.</p></div>
+<section class="panel"><h2>Affected</h2><pre class="affected">Nx Console extension for Visual Studio Code; GitHub Enterprise Server software update signing key</pre></section>
+<section class="panel actions"><h2>Actions</h2><ul><li>Review employee software extensions and restrict automatic updates to trusted sources.</li><li>Audit access tokens and implement mechanisms to disable suspicious or stale credentials.</li><li>Monitor workflow audit records for unauthorised access or anomalous activity.</li><li>Verify that internal repositories do not contain sensitive customer data or secrets.</li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/" rel="noopener">SecurityWeek</a></li></ul>
+<p class="checked">Checked against these sources by qwen3.8-flash before publication.</p></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="sister">Plain-English advice for everyone: <a href="https://theknowledgecabinet.github.io/stay-safe-online/">Stay Safe Online</a></p>
+  <p>Threat Desk: Vulnerabilities, advisories and threat activity, twice a day. Written by AI models running at home from official advisories and named news sources, and fact-checked against them by a second model before publication. <a href="/threat-desk/about/">How it works</a> · <a href="/threat-desk/feed.xml">RSS</a> · Part of <a href="https://theknowledgecabinet.github.io/">The Knowledge Cabinet</a></p>
+</footer>
+</body>
+</html>
